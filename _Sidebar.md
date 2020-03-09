@@ -1,1 +1,1 @@
-[[[https://drive.google.com/file/d/101kowlo8kOhxnOCR-hMInxgf089IrrvF/view?usp=sharing|alt="DuetRRF-LPC Logo"|height=210px|width=210px]]]
+[[[https://i.ibb.co/dBDJtF4/Duet-LPC.jpg|alt="DuetRRF-LPC Logo"|height=210px|width=210px]]]
