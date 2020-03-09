@@ -1,0 +1,10 @@
+There has been some additions made to [standard gcodes](https://duet3d.dozuki.com/Wiki/Gcode) available.
+
+## Additional GCodes
+M122 P200 - This gives an output of pin assignments for the configured board
+
+## Unsupported GCodes
+M915 - Stall detection is currently unsupported on TMC2209
+
+## Additional Meta Information
+Version 3.01 and upwards of RRF includes support for conditional gcode. It does this through [meta commands](https://duet3d.dozuki.com/Wiki/GCode_Meta_Commands) and querying data stored in the [object model](https://duet3d.dozuki.com/Wiki/Object_Model_of_RepRapFirmware).
