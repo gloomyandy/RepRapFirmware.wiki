@@ -2,10 +2,6 @@
 
 Choose the correct corresponding firmware from [here](https://github.com/gloomyandy/RepRapFirmware/releases)
 
-## Ethernet
-
-Although theres nothing stopping this board from working with an ethernet module, I don't have any examples of it being used with one.
-
 ## Wifi
 
 I’ve used a nodemcu ESP8266 with USB programming as it already 5v tolerant and it allows for updating via USB.
