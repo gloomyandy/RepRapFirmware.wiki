@@ -1,4 +1,4 @@
-# SKR v1.4
+# SKR v1.3 and 1.4
 
 Choose the correct corresponding firmware from [here](https://github.com/gloomyandy/RepRapFirmware/releases)
 
@@ -20,7 +20,7 @@ Follow the instructions [here](https://github.com/gloomyandy/RepRapFirmware/wiki
 
 ### Connecting the ESP
 
-The pinout for the SKR can be found [here](https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master/BTT%20SKR%20V1.4/Hardware/BTT%20SKR%20V1.4PIN.pdf) and the schematic for the Duet 2 Wifi for reference can be found [here](https://github.com/T3P3/Duet/blob/master/Duet2/Duet2v1.04/DuetWifiv1.04a_Schematic.pdf). 
+The pinout for the SKR (The EXP1 and EXP2 pinouts are the same for the SKR 1.3 and 1.4) can be found [here](https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master/BTT%20SKR%20V1.4/Hardware/BTT%20SKR%20V1.4PIN.pdf) and the schematic for the Duet 2 Wifi for reference can be found [here](https://github.com/T3P3/Duet/blob/master/Duet2/Duet2v1.04/DuetWifiv1.04a_Schematic.pdf). 
 
 The table below shows the pins required on the ESP and what they are connected to on the SKR.
 
@@ -42,7 +42,7 @@ Follow the instructions on [Getting Started with RRF3](https://github.com/gloomy
 
 ### Board.txt file
 
-You will also need a board.txt file in the sys folder. For the SKR v1.4 with wifi
+You will also need a board.txt file in the sys folder. Below are the contents that should be used. If using this with an SKR v1.3, change the lpc.board value to biquskr_1.3
 
 ```
 //Config for BIQU SKR v1.4
@@ -83,7 +83,7 @@ Follow the instructions detailed [here]((https://github.com/gloomyandy/RepRapFir
 * 5 x 100R resistor
 * jumpers or other ways of connecting to the SKR
 
-### Connecting the SBC to the SKR v1.4
+### Connecting the SBC to the SKR v1.3 or 1.4
 
 The pinout for the SKR can be found [here](https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master/BTT%20SKR%20V1.4/Hardware/BTT%20SKR%20V1.4PIN.pdf) and the schematic for the Duet 3 for reference can be found [here](https://github.com/Duet3D/Duet3-Mainboard-6HC/blob/master/Duet3_Mainboard_v1.0/Duet3_MB_schematic_v1.0.pdf). The raspberry pi GPIO pinout can be found [here](https://www.google.com/search?q=raspberry+pi+gpio+pinout&rlz=1C1CHBD_en-GBGB889GB889&sxsrf=ALeKk01CVlA8N_CGAQqQGp-7_N3pXiV0LA:1586203613303&source=lnms&tbm=isch&sa=X&ved=2ahUKEwid56X3zNToAhXSURUIHX3IAnkQ_AUoAXoECA0QAw&biw=1920&bih=937). 
 
@@ -102,7 +102,7 @@ Don't power the raspberry pi from the SKR. Either us a 12/24v to 5v step down tr
 
 ### Prepare the SD Card
 
-All the SD card on the SKR v1.4 needs is the board.txt file with the following contents
+All the SD card on the SKR v1.3 or 1.4 needs is the board.txt file with the following contents. If using this with an SKR v1.3, change the lpc.board value to biquskr_1.3
 
 ```
 //Config for BIQU SKR v1.4

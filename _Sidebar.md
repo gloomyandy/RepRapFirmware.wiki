@@ -10,4 +10,4 @@
 
 ## Boards
 
-- [SKR v1.4](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.4)
+- [SKR v1.3 and 1.4](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.4)
