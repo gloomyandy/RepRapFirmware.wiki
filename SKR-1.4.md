@@ -29,7 +29,7 @@ The pinout for the SKR can be found [here](https://github.com/bigtreetech/BIGTRE
 The table below shows the pins required on the ESP and what they are connected to on the SKR.
 
 | ESP Pin       | SKR Pin       | Resistor Value  |
-| ------------- |:-------------:| ---------------:|
+| :-------------: |:-------------:| :---------------:|
 | RST           | 1.31          | 470R            |
 | CS/GPIO15     | 0.16          | 2200R           |
 | MOSI/GPIO13   | 0.18          | 47R             |
@@ -94,7 +94,7 @@ The pinout for the SKR can be found [here](https://github.com/bigtreetech/BIGTRE
 The table below shows the pins required on the SBC and what they are connected to on the SKR.
 
 | SBC Pin       | SKR Pin       | Resistor Value  |
-| ------------- |:-------------:| ---------------:|
+| :-------------: |:-------------:| :---------------:|
 | 23/BCM11/SPI0 Clk           | 0.15          | 100R            |
 | 21/BCM9/SPI0 Miso    | 0.17          | 100R           |
 | 19/BCM10/SPI0 Mosi   | 0.18          | 100R             |
