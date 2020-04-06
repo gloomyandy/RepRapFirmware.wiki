@@ -1,5 +1,7 @@
 # SKR v1.4
 
+Choose the correct corresponding firmware from [here](https://github.com/gloomyandy/RepRapFirmware/releases)
+
 ## Ethernet
 
 Although theres nothing stopping this board from working with an ethernet module, I don't have any examples of it being used with one.

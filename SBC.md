@@ -52,7 +52,9 @@ Follow [these](https://edi.wang/post/2019/9/29/setup-net-core-30-runtime-and-sdk
 
 Git Clone the LPC version of DSF
 
-`git clone https://github.com/gloomyandy/DuetSoftwareFramework.git`
+```
+git clone https://github.com/gloomyandy/DuetSoftwareFramework.git
+```
 
 The run
 

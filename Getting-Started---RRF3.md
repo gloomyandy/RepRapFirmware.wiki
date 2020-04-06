@@ -2,15 +2,19 @@ To run this on an LPC based board, a number of items are required.
 
 ## Firmware
 A copy of the firmware is required and can be found [here](https://github.com/gloomyandy/RepRapFirmware/releases). This is placed on the root of the SD card and is flashed to the board on first boot of the device.
-There are two versions of the firmware:
+There are three versions of the firmware:
 * Wifi
 * Ethernet
+* SBC
 
 ### Wifi
 This version is for use on board that are going to be used with a wifi connection. More information will be provided shortly.
 
 ### Ethernet
 This version is for use on boards that have an on board ethernet connection (such as the MKS Sbase) or have an ethernet module separately connected (e.g. Re-Arm)
+
+### SBC
+This version uses an SBC (Single Board Computer) such as a raspberry pi to serve up the webpage, allowing both an ethernet or wifi connection. This acts in the same way as the new Duet 3 + SBC
 
 ## SD Card Structure
 The SD Card structure as detailed [here](https://duet3d.dozuki.com/Wiki/Firmware_Overview#Section_SD_card_structure).
