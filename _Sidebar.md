@@ -5,5 +5,9 @@
 - [[Home]]
 - [Getting Started with RRF3](https://github.com/gloomyandy/RepRapFirmware/wiki/Getting-Started---RRF3)
 - [Custom Commands and G-Code](https://github.com/gloomyandy/RepRapFirmware/wiki/Custom-Commands-and-GCode)
+- [Preparing an ESP8266](https://github.com/gloomyandy/RepRapFirmware/wiki/ESP8266)
+- [Preparing an SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC)
 
 ## Boards
+
+- [SKR v1.4](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.4)

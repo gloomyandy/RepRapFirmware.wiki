@@ -18,7 +18,7 @@ I’ve used a nodemcu ESP8266 with USB programming as it already 5v tolerant and
 
 ### Preparing the ESP
 
-Follow the instructions here.
+Follow the instructions [here](https://github.com/gloomyandy/RepRapFirmware/wiki/ESP8266).
 
 ### Connecting the ESP
 
@@ -78,7 +78,7 @@ Connecting a Single Board Computer, such as a raspberry pi 3B/3B+/4
 
 ### Prepare the Raspberry Pi
 
-Follow the instructions detailed here
+Follow the instructions detailed [here]((https://github.com/gloomyandy/RepRapFirmware/wiki/SBC))
 
 ### BOM
 
