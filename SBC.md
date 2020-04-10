@@ -1,6 +1,6 @@
 A Raspberry Pi 3/3+/4 is recommended
 
-## Prepare the Raspberry Pi
+## Prepare the Raspberry Pi - These instructions should only be used with RRF3.01-RC6
 
 DuetPi is the official Debian image based on Raspbian that is customised for the Duet 3. If you are not very familiar with the Raspberry Pi, it is strongly recommended to use it instead of the stock Raspbian image.
 
@@ -41,10 +41,8 @@ Once this is done, you can install HTTPS support for APT, update the package fee
 ```
 sudo apt-get install apt-transport-https
 sudo apt-get update
-sudo apt install duetcontrolserver=1.2.5.0 duetsd=1.0.5 duettools=1.2.5.0 duetwebserver=1.2.3.1 duetwebcontrol=2.0.7-1 reprapfirmware=1.2.5.0-1 duetruntime=1.2.5.0 duetsoftwareframework=1.2.5.0
+sudo apt-get install duetsoftwareframework
 ```
-
-The last line above installs a certain version of the duetsoftwareframe. That's because currently, LPC does not support the latest version.
 
 #### Prepare the LPC version of DSF
 
@@ -56,9 +54,35 @@ Git Clone the LPC version of DSF
 git clone https://github.com/gloomyandy/DuetSoftwareFramework.git
 ```
 
-The run
+Then run
 
 ```
 cd DuetSoftwareFramework/src/DuetControlServer
 dotnet publish -r linux-arm -c Debug -o /opt/dsf/bin DuetControlServer.csproj
+```
+
+Now you have installed Duet Software Framework, but none of the services has been started yet. As a first step, it is important to start the main application of DSF called Duet Control Server.
+
+```
+sudo systemctl start duetcontrolserver
+```
+
+To make it start automatically on boot, run
+
+```
+sudo systemctl enable duetcontrolserver
+```
+
+#### Duet Web Server
+
+Once DCS has been started, you can start the web server which provides the web interface. This can be achieved by running
+
+```
+sudo systemctl start duetwebserver
+```
+
+Once it has been started, you can make it start on boot as well by running
+
+```
+sudo systemctl enable duetwebserver
 ```
