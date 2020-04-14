@@ -107,11 +107,13 @@ All the SD card on the SKR v1.3 or 1.4 needs is the board.txt file with the foll
 ```
 //Config for BIQU SKR v1.4
 lpc.board = biquskr_1.4
-8266wifi.LpcTfrReadyPin = 1.30
-8266wifi.EspResetPin = 1.31
-linux.TfrReadyPin = 0.28
-lpc.adcEnablePreFilter =true
+8266wifi.lpcTfrReadyPin = 1.30
+8266wifi.espResetPin = 1.31
+sbc.lpcTfrReadyPin = 0.28
+adc.prefilter.enable =true
 ```
+
+Place the board.txt file in a directory called "sys" on the SD card.
 
 ### Finally...
 
