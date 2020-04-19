@@ -7,7 +7,7 @@
 - [Custom Commands and G-Code](https://github.com/gloomyandy/RepRapFirmware/wiki/Custom-Commands-and-GCode)
 - [Preparing an ESP8266](https://github.com/gloomyandy/RepRapFirmware/wiki/ESP8266)
 - [Preparing an SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC)
-- [Updating an SBC] (https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-Update)
+- [Updating an SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-Update)
 
 ## Boards
 
