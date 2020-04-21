@@ -16,6 +16,7 @@ Then
 cd ~
 rm -rf DuetSoftwareFramework/
 ```
+This removes the previously cloned version of the modified framework.
 
 Git Clone the LPC version of DSF
 
@@ -23,7 +24,6 @@ Git Clone the LPC version of DSF
 git clone https://github.com/gloomyandy/DuetSoftwareFramework.git
 ```
 
-This removes the previously cloned version of the modified framework.
 Then stop the DSC service
 
 ```
