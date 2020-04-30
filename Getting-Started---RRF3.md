@@ -21,11 +21,8 @@ The SD Card structure as detailed [here](https://duet3d.dozuki.com/Wiki/Firmware
 This is applicable only to wifi and ethernet versions of the firmware. 
 
 ## DuetWebControl
-An LPC specific version can be found [here](https://github.com/jaysuk/DuetWebControl/releases).
-There are two differences between this version and the official duet version:
-* If a firmware.bin file is uploaded, it is placed in the right location on the SD card and prompts the user to restart the board to apply it.
-* If the board.txt file is edited, DWC prompts the user to restart the machine to apply the changes.
-If the standard version is used, updated firmware files will have to placed directly on the SD Card.
+The standard version of DuetWebControl is now fully compatible with the LPC port.
+It can be found [here](https://github.com/chrishamm/DuetWebControl/releases)
 **This can only be used on the wifi and ethernet versions**
 
 ## Configuration Files
