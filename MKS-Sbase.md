@@ -90,13 +90,13 @@ Follow the instructions on [Getting Started with RRF3](https://github.com/gloomy
 
 ### Board.txt file
 
-You will also need a board.txt file in the sys folder. Below are the contents that should be used. If using this with an SKR v1.3, change the lpc.board value to biquskr_1.3
+You will also need a board.txt file in the sys folder. Below are the contents that should be used.
 
 ```
 //Config for MKS Sbase v1.3
 lpc.board = mkssbase_v1.3
 //wifi pins
-8266wifi.espDataReadyPin = 0.28
+8266wifi.espDataReadyPin = 2.11
 8266wifi.lpcTfrReadyPin = 1.30
 8266wifi.espResetPin = 1.31
 adc.prefilter.enable = true
