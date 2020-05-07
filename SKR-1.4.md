@@ -1,6 +1,6 @@
 # SKR v1.3 and 1.4
 
-Choose the correct corresponding firmware from [here](https://github.com/gloomyandy/RepRapFirmware/releases)
+Choose the correct corresponding firmware from [here](https://github.com/gloomyandy/RepRapFirmware/releases). Remember to rename it to firmware.bin
 
 ## Wifi
 
