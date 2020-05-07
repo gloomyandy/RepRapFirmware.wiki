@@ -1,7 +1,7 @@
 To run this on an LPC based board, a number of items are required.
 
 ## Firmware
-A copy of the firmware is required and can be found [here](https://github.com/gloomyandy/RepRapFirmware/releases). This is placed on the root of the SD card and is flashed to the board on first boot of the device.
+A copy of the firmware is required and can be found [here](https://github.com/gloomyandy/RepRapFirmware/releases) (remember to rename it to just firmware.bin). This is placed on the root of the SD card and is flashed to the board on first boot of the device.
 There are three versions of the firmware:
 * Wifi
 * Ethernet
