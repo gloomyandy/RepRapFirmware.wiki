@@ -21,7 +21,7 @@ Three components need to be removed from the board using a soldering iron.
 They are R39, R42 and C32 and can be found next to the Xmin endstop.
 Once removed, R42 (the bottom one) should be bridged. I used a small piece of wire.
 Below is a photo of a modified board.
-![alt text][https://ibb.co/YQDnnp6]
+![alt text](https://i.ibb.co/r0b884g/IMG-20200426-202229.jpg)
 
 ### BOM
 
