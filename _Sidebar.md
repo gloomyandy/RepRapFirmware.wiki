@@ -11,5 +11,6 @@
 
 ## Boards
 
-- [SKR v1.3 and 1.4](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.4)
-  - Wifi
+- SKR v1.3 and 1.4
+  - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-Wifi)
+  - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-SBC)
