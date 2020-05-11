@@ -30,7 +30,8 @@ The table below shows the pins required on the SBC and what they are connected t
 | 22/BCM25  | 1.31          | 100R             |
 | 6/GND   | GND on EXP1          | None             |
 
-(The wiki used to have pin 0.28 for 22/BCM25. Either 0.28 or 1.31 can be used. 1.31 is now prefered as its on the same header as the other pins)
+(The wiki used to have pin 0.28 for 22/BCM25. Either 0.28 or 1.31 can be used. 1.31 is now prefered as its on the same header as the other pins).
+
 Don't power the raspberry pi from the SKR. Either us a 12/24v to 5v step down transformer or power the pi from the micro usb or usb-c port.
 
 ### Prepare the SD Card
