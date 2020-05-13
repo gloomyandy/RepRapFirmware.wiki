@@ -3,7 +3,7 @@
 Below is a list of items that can be configured using the /sys/board.txt file.
 
 Anything entered in the board.txt file takes precidence over what is set in the firmware.
-
+<font size="3">
 | Item Name      | Variable       | Example  | Description |
 | :------------- |:-------------| :---------------| :---------------|
 | lpc.board | see table below for current list | lpc.board=biquskr_1.4 | This sets the correct board pin mapping to load |
@@ -44,3 +44,4 @@ Anything entered in the board.txt file takes precidence over what is set in the 
 | adc.prefilter.enable | true or false | adc.prefilter.enable = true | This enables or disables the analogue to digital converter filter |
 | adc.preFilter.numberSamples | ? | ? | This sets the number of samples to be used to get each value |
 | adc.preFilter.sampleRate | ? | ? | This sets the analogue to digital converter sample rate |
+</font>
