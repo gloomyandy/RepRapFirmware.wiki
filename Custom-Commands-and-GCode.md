@@ -4,6 +4,9 @@ There has been some additions made to [standard gcodes](https://duet3d.dozuki.co
 M122 P200 - This gives an output of pin assignments for the configured board
 
 ## Unsupported GCodes
+
+M350 - For many of the drivers used on the support board, the microstepping is controlled by hardware (e.g. by installing certain jumpers). The only boards that currently support this are the SKR v1.3 and v1.4 fitted with TMC22XX, with the drivers being controlled by UART.
+
 M915 - Stall detection is currently unsupported on TMC2209
 
 ## Additional Meta Information
