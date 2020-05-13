@@ -27,8 +27,10 @@ The table below shows the pins required on the SBC and what they are connected t
 | 21/BCM9/SPI0 Miso    | 0.17          | 100R           |
 | 19/BCM10/SPI0 Mosi   | 0.18          | 100R             |
 | 24/BCM8/SPIO CE0   | 0.16          | 100R             |
-| 22/BCM25  | 0.28          | 100R             |
+| 22/BCM25  | 1.31          | 100R             |
 | 6/GND   | GND on EXP1          | None             |
+
+(The wiki used to have pin 0.28 for 22/BCM25. Either 0.28 or 1.31 can be used. 1.31 is now prefered as its on the same header as the other pins).
 
 Don't power the raspberry pi from the SKR. Either us a 12/24v to 5v step down transformer or power the pi from the micro usb or usb-c port.
 
@@ -39,9 +41,7 @@ All the SD card on the SKR v1.3 or 1.4 needs is the board.txt file with the foll
 ```
 //Config for BIQU SKR v1.4
 lpc.board = biquskr_1.4
-8266wifi.lpcTfrReadyPin = 1.30
-8266wifi.espResetPin = 1.31
-sbc.lpcTfrReadyPin = 0.28
+sbc.lpcTfrReadyPin = 1.31
 adc.prefilter.enable =true
 ```
 
