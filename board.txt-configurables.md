@@ -5,7 +5,7 @@ Below is a list of items that can be configured using the /sys/board.txt file.
 Anything entered in the board.txt file takes precidence over what is set in the firmware.
 
 |Item Name|Example|Description|
-| :------------- |:-------------| :---------------| :---------------|
+| :------------- |:-------------| :---------------|
 |lpc.board|lpc.board = biquskr_1.4|This sets the correct board pin mapping to load. See table below for current list|
 |leds.diagnostic|leds.diagnostic = 1.18|This would set the correct pin for controlling a diagnostic pin|
 |stepper.enablePins|stepper.enablePins = {0.4,0.10,0.19,0.21,4.29}|Sets the driver enable pins in the order 0, 1, 2, 3 and 4|
