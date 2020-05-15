@@ -18,6 +18,8 @@
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-Wifi)
   - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-SBC)
   - [Connecting a PanelDue or TFT](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-PanelDue)
+  - [SKR v1.3 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.3-Pins)
+  - [SKR v1.4 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.4-Pins)
 - MKS Sbase v1.3
   - [Connecting via Ethernet](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-Sbase-Ethernet)
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-Sbase-Wifi)
