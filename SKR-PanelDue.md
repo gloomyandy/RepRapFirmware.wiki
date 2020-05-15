@@ -2,12 +2,38 @@
 
 It is possible to connect a PanelDue to an SKR board.
 
-To do so, 4 pins of the 5 pin TFT header are to be used.
+To do so, 4 pins of the 5 pin TFT header are to be used. 
+Pinouts of both boards have been included below.
 
 ## SKR v1.3 pinout
 
-![alt text](https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master/BTT%20SKR%20V1.3/hardware/SKRpinoutpic.jpg)
+Use pins +5V, GND, TX0 and RX0. These should be connected to +5V, GND, TX and RX on the PanelDue, making sure that TX and RX are swapped.
+
+![alt text](https://ibb.co/Kr6HPnv][img]https://i.ibb.co/3C1H3KZ/skrv1-3.png)
 
 ## SKR v1.4 pinout
 
-![image](https://drive.google.com/uc?export=view&id=1sfaaYfGTIF8Zs-JFP44lC2W7HPUlcEYM)
+Use pins NPWR, GND, TX0 and RX0. These should be connected to +5V, GND, TX and RX on the PanelDue, making sure that TX and RX are swapped.
+Also make sure that the jumper on the NPWR header is between NPWR and +5V.
+
+![image](https://ibb.co/gjTnpSD][img]https://i.ibb.co/smwBGKF/skr-1-4.png)
+
+# Connecting a TFT24, TFT28, TFT32 or TFT35
+
+User bcbob has modified the firmware on the above boards to allow them to work with the RRF3.
+
+This would work with both the LPC version and original Duets (to be confirmed).
+
+The firmware files can be found [here](https://github.com/bcmob/BIGTREETECH-TouchScreenFirmware/tree/master/Copy%20to%20SD%20Card%20root%20directory%20to%20update%20-%20Unified%20Menu%20Material%20theme)
+
+Connection to the board is the same as above and would use either the AUX1 port or TFT port on the screen depending on model.
+
+# Firmware Configuration (RRF3.01-RC12 Onwards)
+
+The functionality in the firmware has been modified for PanelDue's
+
+The following code must now be added to get them to function.
+
+```
+M575 P1 S1 B57600
+```
