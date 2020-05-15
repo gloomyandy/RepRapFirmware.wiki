@@ -9,3 +9,5 @@ To do so, 4 pins of the 5 pin TFT header are to be used.
 ![alt text](https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master/BTT%20SKR%20V1.3/hardware/SKRpinoutpic.jpg)
 
 ## SKR v1.4 pinout
+
+![alt text](https://drive.google.com/open?id=1sfaaYfGTIF8Zs-JFP44lC2W7HPUlcEYM)
