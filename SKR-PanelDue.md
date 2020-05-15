@@ -10,4 +10,4 @@ To do so, 4 pins of the 5 pin TFT header are to be used.
 
 ## SKR v1.4 pinout
 
-![image](https://drive.google.com/open?id=1sfaaYfGTIF8Zs-JFP44lC2W7HPUlcEYM)
+![image](https://drive.google.com/uc?export=view&id=1sfaaYfGTIF8Zs-JFP44lC2W7HPUlcEYM)
