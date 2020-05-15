@@ -9,14 +9,14 @@ Pinouts of both boards have been included below.
 
 Use pins +5V, GND, TX0 and RX0. These should be connected to +5V, GND, TX and RX on the PanelDue, making sure that TX and RX are swapped.
 
-![alt text](https://ibb.co/Kr6HPnv][img]https://i.ibb.co/3C1H3KZ/skrv1-3.png)
+![alt text](https://i.ibb.co/3C1H3KZ/skrv1-3.png)
 
 ## SKR v1.4 pinout
 
 Use pins NPWR, GND, TX0 and RX0. These should be connected to +5V, GND, TX and RX on the PanelDue, making sure that TX and RX are swapped.
 Also make sure that the jumper on the NPWR header is between NPWR and +5V.
 
-![image](https://ibb.co/gjTnpSD][img]https://i.ibb.co/smwBGKF/skr-1-4.png)
+![image](https://i.ibb.co/smwBGKF/skr-1-4.png)
 
 # Connecting a TFT24, TFT28, TFT32 or TFT35
 
