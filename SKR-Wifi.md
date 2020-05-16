@@ -36,6 +36,8 @@ The table below shows the pins required on the ESP and what they are connected t
 | VIN(5v)   | 5v on EXP1          | None             |
 | GND   | GND on EXP1          | 2200R to RST             |
 
+If you would prefer a PCB connected to the board, user PCR has created a wifi board for the SKR v1.3 and 1.4. It can be purchased on tindie [here](https://www.tindie.com/products/pcr/reprapfirmware-wifi-adapterboard-for-skr1314/) 
+
 ### Prepare the SD Card
 
 Follow the instructions on [Getting Started with RRF3](https://github.com/gloomyandy/RepRapFirmware/wiki/Getting-Started---RRF3)
