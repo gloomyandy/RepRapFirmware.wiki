@@ -23,4 +23,4 @@
 - MKS Sbase v1.3
   - [Connecting via Ethernet](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-Sbase-Ethernet)
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-Sbase-Wifi)
-  - [MKS Sbase v1.3](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-Sbase-Pins)
+  - [MKS Sbase v1.3 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-Sbase-Pins)
