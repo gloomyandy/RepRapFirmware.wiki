@@ -14,7 +14,9 @@ There are a number of boards which have configurations pre-configured. They are
 * ReArm
 * Smoothieboard
 
-If your board is not on the list, use the generic profile and the pin number for each input/output in the config.g file.
+If your board is not on the list, use the generic profile and the pin number for each input/output in the config.g file and get in touch and we can add native support.
 
 ## Configuration
 Each board can be configured in the config.g file using either the pin number (e.g. P1.27), the name printed on the PCB or the standardised name shown on the page for the board.
+
+*Note: This firmware does not show up as a mass storage device when connected to a computer. Physical access to the internal sdcard or a network connection to the board may be required in order to revert back or update.*

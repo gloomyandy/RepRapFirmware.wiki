@@ -32,3 +32,8 @@ These should be added to the /sys folder on the SD Card or uploaded via DWC to t
 ## Board.txt file
 This needs to be added to the /sys folder on the SD Card for the wifi and ethernet versions or in the root of the SD Card for the SBC version.
 Examples can be found [here](https://github.com/gloomyandy/RepRapFirmware/tree/v3.01-dev-lpc/LPC/ExampleBoardConfig)
+
+## Updating
+When updating to new versions of the firmware, please read the following files:
+- [Whats new in RRF](https://github.com/Duet3D/RepRapFirmware/blob/v3-dev/WHATS_NEW_RRF3.md) This details all of the changes made to the RepRapFirmware between each version.
+- [Whats new in RRF - LPC Specific](https://github.com/gloomyandy/RepRapFirmware/blob/v3.01-dev-lpc/WHATS_NEW_LPC.md) This details any LPC specific changes which have been made to RepRapFirmware between each version.
