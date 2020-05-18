@@ -53,6 +53,7 @@ Current preprogrammed boards
 | :------------- |:-------------|
 |azsmzmini|Azsmz Mini|
 |azteegx5mini1.1|Azteeg X5 Mini v1.1|
+|azteegx5mini3|Azteeg X5 Mini v3|
 |biquskr_1.1|SKR v1.1|
 |biquskr_1.3|SKR v1.3|
 |biquskr_1.4|SKR v1.4|
