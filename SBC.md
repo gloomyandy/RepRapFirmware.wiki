@@ -18,8 +18,9 @@ When the image of your choice has been flashed, the Duet 3 can be connected to v
 As soon as your Raspberry Pi has established an internet connection, it is recommended to install the latest updates. To do so, connect via SSH (e.g. via PuTTY) to your Raspberry Pi or open a terminal and run
 
 ```
-sudo apt-get update
-sudo apt-get upgrade
+sudo apt update
+sudo apt upgrade
+sudo apt install git
 ```
 
 This will install the latest software components and the latest RepRapFirmware version on your Duet 3.
