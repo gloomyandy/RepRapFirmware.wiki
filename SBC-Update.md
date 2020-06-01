@@ -1,5 +1,21 @@
 ## Updating a working SBC
 
+### Automated Method
+
+LPC User PCR has very kindly writted a script that can be used to update the LPC specific changes to DSF.  
+To do so, send the following:
+
+```
+wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/LPC_DSF_update.sh
+sudo chmod 755 LPC_DSF_update.sh
+./LPC_DSF_update.sh
+```
+
+This does everything from the manual section below.  
+Finally, update the firmware on your LPC board.
+
+### Manual Method
+
 SSH into your raspberry pi (or other SBC)
 
 Run 

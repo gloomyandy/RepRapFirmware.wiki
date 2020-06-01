@@ -20,7 +20,6 @@ As soon as your Raspberry Pi has established an internet connection, it is recom
 ```
 sudo apt update
 sudo apt upgrade
-sudo apt install git
 ```
 
 This will install the latest software components and the latest RepRapFirmware version on your Duet 3.
@@ -45,9 +44,29 @@ sudo apt-get update
 sudo apt-get install duetsoftwareframework
 ```
 
-#### Prepare the LPC version of DSF
+#### Prepare the LPC version of DSF - Automated Script
+
+LPC User PCR has very kindly writted a script that can be used to install the LPC specific changes to DSF.  
+To do so, send the following:
+
+```
+wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/LPC_DSF_install.sh
+sudo chmod 755 LPC_DSF_install.sh 
+./LPC_DSF_install.sh
+```
+
+This does everything from the manual section below.  
+Thats the SBC prepared and ready.
+
+#### Prepare the LPC version of DSF - Manual Method
 
 Follow [these](https://edi.wang/post/2019/9/29/setup-net-core-30-runtime-and-sdk-on-raspberry-pi-4) instructions to install dotnetcore on the raspberry pi.
+
+Install Git
+
+```
+sudo apt install git
+```
 
 Git Clone the LPC version of DSF
 
