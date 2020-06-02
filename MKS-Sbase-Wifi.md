@@ -63,7 +63,7 @@ You will also need a board.txt file in the sys folder. Below are the contents th
 
 ```
 //Config for MKS Sbase v1.3
-lpc.board = mkssbase_v1.3
+lpc.board = mkssbase_1.3
 //wifi pins
 8266wifi.espDataReadyPin = 2.11
 8266wifi.lpcTfrReadyPin = 1.30
