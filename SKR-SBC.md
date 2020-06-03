@@ -63,24 +63,4 @@ Once you've connected to the raspberry pi through your router, start to customis
 
 ### Errors
 
-If you get the following error
-```
-Timeout while waiting for transfer ready pin
-```
-
-Try lowering the SPI transfer speed.  
-To do so, SSH into the raspberry pi.  
-Enter the following:
-
-```
-sudo systemctl stop duetcontrolserver
-nano /opt/dsf/conf/config.json
-```
-change the "SpiFrequency" from 8000000 to 4000000  
-then ctrl+x and enter to save.  
-Then
-```
-sudo systemctl start duetcontrolserver
-```
-
-Please report any other disconnects on either the forum or discord.
+Please report any  disconnects on either the forum or discord.
