@@ -1,19 +1,19 @@
-# SKR v1.4 Pin names
+# MKS SGen L v1.0 Pin names
 
-## SKR v1.4 Pinout Diagram
+## MKS SGen L v1.0 Pinout Diagram
 
-![image](https://i.ibb.co/smwBGKF/skr-1-4.png)
+![image](https://i.ibb.co/Hd4gzbH/download.png)
 
-## SKR v1.4 Pins in Firmware
+## MKS SGen L v1.0 Pins in Firmware
 
 Driver pin numbers. They are separated into driver number.
 
 |Pin Type|0|1|2|3|4|
 | :------------- |:-------------|:-------------|:-------------|:-------------|:-------------|
-|Enable Pins|2.1|2.8|0.21|2.12|1.16|
-|Step Pins|2.2|0.19|0.22|2.13|1.15|
-|Direction Pins|2.6|0.20|2.11|0.11|1.14|
-|UART Pins|1.10|1.9|1.8|1.4|1.1|
+|Enable Pins|2.1|2.8|0.21|2.12|0.10|
+|Step Pins|2.2|0.19|0.22|2.13|0.1|
+|Direction Pins|2.3|0.20|2.11|0.11|0.0|
+|UART Pins|1.4|1.9|1.14|1.16|4.29|
 
 Other pin numbers. Either name can be used in the firmware (config.g).
 
