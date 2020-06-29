@@ -7,10 +7,13 @@ There are a number of boards which have configurations pre-configured. They are
 
 * Azsmz Mini
 * Azteeg X5 Mini v1.1
+* Azteeg X5 Mini v2
+* Azteeg X5 Mini v3
 * SKR v1.1
 * SKR v1.3
 * SKR v1.4 (both the standard and turbo versions)
 * MKS Sbase v1.3
+* MKS SGen L v1.0
 * ReArm
 * Smoothieboard
 

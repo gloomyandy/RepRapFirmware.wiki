@@ -11,6 +11,7 @@
 - [Preparing an SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC)
 - [Updating an SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-Update)
 - [board.txt Entries](https://github.com/gloomyandy/RepRapFirmware/wiki/board.txt-configurables)
+- [Sensorless Homing and Stall Detection](https://github.com/gloomyandy/RepRapFirmware/wiki/Sensorless-Homing)
 
 ## Boards
 

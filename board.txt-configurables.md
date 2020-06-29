@@ -14,6 +14,7 @@ Anything entered in the board.txt file takes precidence over what is set in the 
 |stepper.digipotFactor|stepper.digipotFactor = 113.33|Sets the output current for a built in driver as a factor of 255 against max current|
 |stepper.TmcUartPin|stepper.TmcUartPin = {1.10,1.9,1.8,1.4,1.1}|Sets the pin numbers used for communications with TMC22XX drivers using a UART interface|
 |stepper.numSmartDriver|stepper.numSmartDriver = 3|Sets the number of TMC22XX drivers installed between 1 and 5. Drivers must be installed from drive 0|
+|stepper.TmcDiagPins|stepper.TmcDiagPins = {1.29, 1.28}|Sets the stall detection diag pins. Typically same pin as the endstop pin|
 |heat.tempSensePins|heat.tempSensePins = {0.25,0.23}|Sets the temperature sensor pins starting with the bed. Accepts a maximum of 3 entries|
 |heat.spiTempSensorCSPins|heat.spiTempSensorCSPins = {1.21, NoPin}|Sets the SPI temperature sensor chip select pin. LPC accepts a maximum of 2 sensors. Either 0, 1 or 2. Can be set to 255 to indicate no channel to be used|
 |heat.spiTempSensorChannel|heat.spiTempSensorChannel = 255| LPC has three SPI interfaces (two channels 0 and 1 are hardware based - SSP0 and SSP1 channel 2 is software), this selects which SPI channel is used to communicate with the temperature sensor board. Can be set to 255 to indicate no channel to be used|
@@ -53,6 +54,7 @@ Current preprogrammed boards
 | :------------- |:-------------|
 |azsmzmini|Azsmz Mini|
 |azteegx5mini1.1|Azteeg X5 Mini v1.1|
+|azteegx5mini2|Azteeg X5 Mini v2|
 |azteegx5mini3|Azteeg X5 Mini v3|
 |biquskr_1.1|SKR v1.1|
 |biquskr_1.3|SKR v1.3|
@@ -60,6 +62,7 @@ Current preprogrammed boards
 |generic|maps all pins as available by pin number. Not recommended for normal use|
 |mbed|For the mbed developer board|
 |mkssbase_1.3|MKS Sbase v1.3|
+|mkssgenl_1.0| MKS SGen L v1.0|
 |rearm|ReArm|
 |smoothieboard|Smoothieboard|
 
