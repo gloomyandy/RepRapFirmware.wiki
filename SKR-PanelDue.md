@@ -20,6 +20,16 @@ Also make sure that the jumper on the NPWR header is between NPWR and +5V.
 
 # Connecting a TFT24, TFT28, TFT32 or TFT35
 
+There are two options about how to connect a TFT display.
+
+## Option 1
+
+Use the original firmware on the screen.  
+In the config file for the screen, change the baudrate to 57600.  
+In the config.g file for RRF, modify the M575 to change S1 to S3. If that line is not in your config.g file, see below.  
+
+## Option 2
+
 User bcbob has modified the firmware on the above boards to allow them to work with the RRF3.
 
 This would work with both the LPC version and original Duets (to be confirmed).
