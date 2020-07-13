@@ -15,6 +15,7 @@
 - [Sensorless Homing and Stall Detection](https://github.com/gloomyandy/RepRapFirmware/wiki/Sensorless-Homing)
 - [User Created Guides](https://github.com/gloomyandy/RepRapFirmware/wiki/UserGuides)
 - [User Created Configs](https://github.com/gloomyandy/RepRapFirmware/wiki/UserConfigs)
+- [Connecting a BLTouch](https://github.com/gloomyandy/RepRapFirmware/wiki/bltouch)
 
 ## Boards
 
