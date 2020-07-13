@@ -30,7 +30,7 @@ M950 S0 C"servo0"                              ; Setup servo 0 as servo port on 
 
 ### MKS SGen L v1.0
 
-(<https://i.ibb.co/tbZpFXn/MKSSGENLBLTOUCH.jpg)
+(https://i.ibb.co/tbZpFXn/MKSSGENLBLTOUCH.jpg)
 Connect the BLTouch as in the image above.
 
 Your config.g should be modified as below.
