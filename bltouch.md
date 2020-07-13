@@ -106,7 +106,7 @@ pin up
 ```
 In it, you could paste the following code
 ```
-M280 P0 S10 ; Send PWM channel 0 the s10 (angle) command
+M280 P0 S90 ; Send PWM channel 0 the s10 (angle) command
 ```
 
 Create a file in your macros folder called
@@ -115,7 +115,7 @@ pin down
 ```
 In it, you could paste the following code
 ```
-M280 P0 S90 ; Send PWM channel 0 the S90 (angle) command
+M280 P0 S10 ; Send PWM channel 0 the S90 (angle) command
 ```
 
 Create a file in your macros folder called
