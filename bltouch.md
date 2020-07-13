@@ -28,6 +28,8 @@ M558 P9 H6 F120 T8000 X0 Y0 Z1 C"^probe"       ; disable Z probe but set dive he
 M950 S0 C"servo0"                              ; Setup servo 0 as servo port on SKR
 ```
 
+You will also need to set up your probe offset using [G31](https://duet3d.dozuki.com/Wiki/Gcode#Section_G31_Set_or_Report_Current_Probe_status) and your [mesh probing grid](https://duet3d.dozuki.com/Wiki/Gcode#Section_M557_Set_Z_probe_point_or_define_probing_grid)
+
 ### MKS SGen L v1.0
 
 ![image](https://i.ibb.co/tbZpFXn/MKSSGENLBLTOUCH.jpg)  
@@ -38,6 +40,8 @@ Your config.g should be modified as below.
 M558 P9 H6 F120 T8000 X0 Y0 Z1 C"^zstop"       ; disable Z probe but set dive height, probe speed and travel speed
 M950 S0 C"servo0"                              ; Setup servo 0 as servo port on SKR
 ```
+
+You will also need to set up your probe offset using [G31](https://duet3d.dozuki.com/Wiki/Gcode#Section_G31_Set_or_Report_Current_Probe_status) and your [mesh probing grid](https://duet3d.dozuki.com/Wiki/Gcode#Section_M557_Set_Z_probe_point_or_define_probing_grid)
 
 ## Other files to modify
 
