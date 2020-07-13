@@ -1,0 +1,5 @@
+# User Created Guides
+
+Here are some links to guides produced by users. They could be for specific printers or specific boards.
+
+- 3DPrintBeginner - [Sidewinder X1 using SKR 1.3/1.4](https://3dprintbeginner.com/reprap-firmware-on-sidewinder-x1/)

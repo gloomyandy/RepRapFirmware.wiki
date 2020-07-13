@@ -3,6 +3,7 @@
 ## RepRapFirmware for LPC Boards
 
 - [[Home]]
+- [Supported Boards and Drivers](https://github.com/gloomyandy/RepRapFirmware/wiki/Supported)
 - [Getting Started with RRF3](https://github.com/gloomyandy/RepRapFirmware/wiki/Getting-Started---RRF3)
 - [Differences to DC42's RRF3](https://github.com/gloomyandy/RepRapFirmware/wiki/Differences)
 - [Custom Commands and G-Code](https://github.com/gloomyandy/RepRapFirmware/wiki/Custom-Commands-and-GCode)
@@ -12,6 +13,7 @@
 - [Updating an SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-Update)
 - [board.txt Entries](https://github.com/gloomyandy/RepRapFirmware/wiki/board.txt-configurables)
 - [Sensorless Homing and Stall Detection](https://github.com/gloomyandy/RepRapFirmware/wiki/Sensorless-Homing)
+- [User Created Guides](https://github.com/gloomyandy/RepRapFirmware/wiki/UserGuides)
 
 ## Boards
 
