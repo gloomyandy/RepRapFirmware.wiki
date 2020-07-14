@@ -32,7 +32,7 @@ The table below shows the pins required on the SBC and what they are connected t
 
 (The wiki used to have pin 0.28 for 22/BCM25. Either 0.28 or 1.31 can be used. 1.31 is now prefered as its on the same header as the other pins).
 
-![image](https://i.ibb.co/q0rp8GX/qzuldu0-Imgur.jpg)
+![image](https://i.ibb.co/q0rp8GX/qzuldu0-Imgur.jpg)  
 Image created by [teaching tech](https://www.youtube.com/channel/UCbgBDBrwsikmtoLqtpc59Bw)
 
 Don't power the raspberry pi from the SKR. Either us a 12/24v to 5v step down transformer or power the pi from the micro usb or usb-c port.
