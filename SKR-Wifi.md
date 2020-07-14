@@ -22,7 +22,7 @@ Follow the instructions [here](https://github.com/gloomyandy/RepRapFirmware/wiki
 
 The pinout for the SKR (The EXP1 and EXP2 pinouts are the same for the SKR 1.3 and 1.4) can be found [here](https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master/BTT%20SKR%20V1.4/Hardware/BTT%20SKR%20V1.4PIN.pdf) and the schematic for the Duet 2 Wifi for reference can be found [here](https://github.com/T3P3/Duet/blob/master/Duet2/Duet2v1.04/DuetWifiv1.04a_Schematic.pdf). 
 
-The table below shows the pins required on the ESP and what they are connected to on the SKR.
+The table below shows the pins required on the ESP and what they are connected to on the SKR. Please ensure that your cables are no longer than 30cm although they should ideally be as short as possible.  
 
 | ESP Pin       | SKR Pin       | Resistor Value  |
 | :-------------: |:-------------:| :---------------:|

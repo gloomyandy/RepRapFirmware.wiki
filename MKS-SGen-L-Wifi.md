@@ -22,7 +22,7 @@ Follow the instructions [here](https://github.com/gloomyandy/RepRapFirmware/wiki
 
 The pinout for the MKS SGen L can be found [here](https://github.com/makerbase-mks/SGEN_L/blob/master/Hardware/MKS%20SGEN_L%20V1.0_001/MKS%20SGEN_L%20V1.0_001%20PIN.pdf) and the schematic for the Duet 2 Wifi for reference can be found [here](https://github.com/T3P3/Duet/blob/master/Duet2/Duet2v1.04/DuetWifiv1.04a_Schematic.pdf). 
 
-The table below shows the pins required on the ESP and what they are connected to on the SKR.
+The table below shows the pins required on the ESP and what they are connected to on the SKR. Please ensure that your cables are no longer than 30cm although they should ideally be as short as possible.  
 
 | ESP Pin       | MKS SGen Pin       | Resistor Value  |
 | :-------------: |:-------------:| :---------------:|

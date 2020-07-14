@@ -19,7 +19,7 @@ Follow the instructions detailed [here](https://github.com/gloomyandy/RepRapFirm
 
 The pinout for the MKS SGen L can be found [here](https://github.com/makerbase-mks/SGEN_L/blob/master/Hardware/MKS%20SGEN_L%20V1.0_001/MKS%20SGEN_L%20V1.0_001%20PIN.pdf) and the schematic for the Duet 3 for reference can be found [here](https://github.com/Duet3D/Duet3-Mainboard-6HC/blob/master/Duet3_Mainboard_v1.0/Duet3_MB_schematic_v1.0.pdf). The raspberry pi GPIO pinout can be found [here](https://www.google.com/search?q=raspberry+pi+gpio+pinout&rlz=1C1CHBD_en-GBGB889GB889&sxsrf=ALeKk01CVlA8N_CGAQqQGp-7_N3pXiV0LA:1586203613303&source=lnms&tbm=isch&sa=X&ved=2ahUKEwid56X3zNToAhXSURUIHX3IAnkQ_AUoAXoECA0QAw&biw=1920&bih=937). 
 
-The table below shows the pins required on the SBC and what they are connected to on the MKS SGen L.
+The table below shows the pins required on the SBC and what they are connected to on the MKS SGen L. Please ensure that your cables are no longer than 30cm although they should ideally be as short as possible.  
 
 | SBC Pin       | MKS SGen L Pin       | Resistor Value  |
 | :-------------: |:-------------:| :---------------:|
