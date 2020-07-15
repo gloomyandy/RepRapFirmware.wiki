@@ -26,11 +26,22 @@ D3 sets the driver into stealthchop mode. V40 sets the speed at which the driver
 
 This is where the main setup of sensorless homing takes place.  
 
+Before using the examples below to config the sensorless homing, it is suggested to test each axis with the following homing code. Ensure that you comment out your current homing code using ;  
+The code would go in the homex.g or homey.g  
+
+```
+M915 P0 S-127 H10 R1 ; Set very sensitive stall detect
+M574 X1 S3 ; configure endstop for stall detection
+G1 X200 H1 ; Should stall pretty much immediately
+```
+
+Once you have confirmed that your motors are stalling, carry on adapting the below examples for your printer.  
+
 Example files can be found below
 *[cartesian](https://drive.google.com/drive/folders/1WnLpNlcJDQvxbuI_45OOlouHLRHWYFNu)
 *[corexy](https://drive.google.com/file/d/13wBrTU-znwl0BmK4Yl2o9nwEww_Cc6zg/view?usp=sharing)
 
 The S, H and R values will probably need tweaking for your system.  
 H is typically 200 for 1.8 degree motors and 400 for 0.9 degree motors.
-S is the stall detection threshold which should be between -64 and +64.  
+S is the stall detection threshold which should be between -127 and +127. The LPC port has a wider sensitivity range than the duet version of RRF.  
 R is the action to take on detecting a stall. 0 = no action (default), 1 = just report it, 2 = pause print, 3 = pause print, execute /sys/rehome/.g, and resume print
