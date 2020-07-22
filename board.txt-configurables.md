@@ -62,7 +62,7 @@ Current preprogrammed boards
 |generic|maps all pins as available by pin number. Not recommended for normal use|
 |mbed|For the mbed developer board|
 |mkssbase_1.3|MKS Sbase v1.3|
-|mkssgenl_1.0| MKS SGen L v1.0|
+|mkssgenl_1.0|MKS SGen L v1.0|
 |rearm|ReArm|
 |smoothieboard|Smoothieboard|
 

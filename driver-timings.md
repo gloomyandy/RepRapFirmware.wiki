@@ -4,12 +4,12 @@ Some drivers (such as the DRV8825) require specifying the timing information as 
 
 Some examples can be found below. These are to be configured as part of the config.g file.
 
-| Driver Type      | Timing       | Resistor Value  |
+| Driver Type      | Timing       | Example  |
 | :------------- |:-------------| :---------------|
 | A4982           | 1.0:1.0:0.2:0.2          | M569 P0 S0 T1.0:1.0:0.2:0.2            |
 | A4988     | 1.0:1.0:0.2:0.2          | M569 P0 S0 T1.0:1.0:0.2:0.2           |
 | A5984   | 1.0:1.0:0.4:0.4          | M569 P0 S0 T1.0:1.0:0.4:0.4             |
 | DRV8825   | 1.9:1.9:0.65:0.65          | M569 P0 S0 T1.9:1.9:0.65:0.65             |
 | THB6128  | 0.5:0.5:0.5:0.5          | M569 P0 S0 T0.5:0.5:0.5:0.5             |
-| TMC220x   | 0.1:0.1:0.02:0.02          | M569 P0 S0 T0.1:0.1:0.02:0.02             |
-| TMC222x   | 0.1:0.1:0.02:0.02          | M569 P0 S0 T0.1:0.1:0.02:0.02            |
+| TMC220x   |           | M569 P0 S0              |
+| TMC222x   |           | M569 P0 S0             |
