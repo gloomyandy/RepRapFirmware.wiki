@@ -33,8 +33,8 @@ The table below shows the pins required on the ESP and what they are connected t
 | SCLK/GPIO14  | 0.15          | 47R             |
 | ESP_DATA_Ready/GPIO0   | 2.11          | 2200R             |
 | LPC_DATA_Ready/GPIO4   | 1.30          | None            |
-| VIN(5v)   | 5v on EXP1          | None             |
-| GND   | GND on EXP1          | 2200R to RST             |
+| VIN(5v)   | 5v on J3          | None             |
+| GND   | GND on J3          | 2200R to RST             |
 
 
 ### Prepare the SD Card
