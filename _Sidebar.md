@@ -19,6 +19,10 @@
 
 ## Boards
 
+- SKR v1.1
+  - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.1-Wifi)
+  - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.1-SBC)
+  - [SKR v1.1 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.1-Pins)
 - SKR v1.3 and 1.4
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-Wifi)
   - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-SBC)
@@ -33,3 +37,7 @@
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-SGen-L-Wifi)
   - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-SGen-L-SBC)
   - [MKS SGen L v1.0 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-SGen-L-Pins)
+- Re-Arm
+  - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/Re-Arm-Wifi)
+  - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/Re-Arm-SBC)
+  - [Re-Arm Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/Re-Arm-Pins)
