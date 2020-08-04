@@ -30,7 +30,7 @@ In the config.g file for RRF, modify the M575 to change S1 to S3. If that line i
 
 ## Option 2
 
-User bcbob has modified the firmware on the above boards to allow them to work with the RRF3.
+User bcmob has modified the firmware on the above boards to allow them to work with the RRF3.
 
 This would work with both the LPC version and original Duets (to be confirmed).
 
@@ -47,3 +47,12 @@ The following code must now be added to get them to function.
 ```
 M575 P1 S1 B57600
 ```
+
+# Board.txt Configuration
+
+Make sure you have the following  
+```
+serial.aux.rxTxPins = {0.3, 0.2}
+```
+
+*This cannot be used in conjunction with DWC based updating of the ESP firmware on the SKR v1.3*
