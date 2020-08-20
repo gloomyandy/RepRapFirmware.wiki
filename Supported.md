@@ -1,4 +1,4 @@
-## Boards with native support
+## LPC Boards with native support
 There are a number of boards which have configurations pre-configured. They are
 
 * Azsmz Mini
@@ -14,6 +14,13 @@ There are a number of boards which have configurations pre-configured. They are
 * Smoothieboard
 
 If your board is not on the list, use the generic profile and the pin number for each input/output in the config.g file and get in touch and we can add native support.
+
+## STM32 Boards with native support
+There are There are a number of boards which have configurations pre-configured. They are
+
+* SKR Pro v1.1
+* SKR Pro v1.2
+* BTT GTR v1.0 (currently, the M5 addon board is not supported)
 
 ## Supported Drivers
 

@@ -1,4 +1,4 @@
-## Preparing an ESP
+## Preparing an ESP8266 - LPC Specific
 
 The image for to flash to the ESP can be found [here](https://github.com/gloomyandy/DuetWiFiSocketServer/releases).   
 Make sure you download DuetWifiServer.bin
@@ -11,7 +11,7 @@ You can also follow [PCR's instructions](https://rosspeter.org/flashing-the-webs
 
 On a side note, I have a very handy little tool installed on my main laptop thats monitoring for any serial devices as they are plugged in and you get a popup with the Com port number. If you’re interested, it can be found [here](https://helmpcb.com/software/serial-port-monitor).
 
-## Updating an ESP
+## Updating an ESP8266
 
 There are two methods to update the boards if a new version of the ESP firmware is released
 

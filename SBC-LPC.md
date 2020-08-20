@@ -1,3 +1,5 @@
+# Preparing an SBC - LPC Specific
+
 A Raspberry Pi 3/3+/4 is recommended (Raspberry Pi Zero and lower than a 3 (i.e. the original and 2b) are not supported)
 
 ## Prepare the Raspberry Pi - These instructions should only be used with RRF3.01-RC6 onwards

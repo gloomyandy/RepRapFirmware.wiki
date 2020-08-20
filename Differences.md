@@ -1,4 +1,4 @@
-# Differences to [DC42's RepRapFirmware](https://github.com/dc42/RepRapFirmware)
+# Differences to [DC42's RepRapFirmware](https://github.com/dc42/RepRapFirmware) - Applicable to the LPC Build
 
 The CPUs targeted in this port only have 64K RAM which is less than those that run dc42s RepRapFirmware. Further, there is also some differences between the CPUs, and the following outlines the main differences in this port:  
 * A maximum of 4 files can be open at a time.

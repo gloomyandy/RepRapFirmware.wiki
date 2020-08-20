@@ -1,6 +1,6 @@
 [[https://i.ibb.co/dBDJtF4/Duet-LPC.jpg|alt="DuetRRF-LPC Logo"|height=210px|width=210px]]
 
-## RepRapFirmware for LPC Boards
+## RepRapFirmware for LPC and STM32 Boards
 
 - [[Home]]
 - [Supported Boards and Drivers](https://github.com/gloomyandy/RepRapFirmware/wiki/Supported)
@@ -8,16 +8,24 @@
 - [Differences to DC42's RRF3](https://github.com/gloomyandy/RepRapFirmware/wiki/Differences)
 - [Custom Commands and G-Code](https://github.com/gloomyandy/RepRapFirmware/wiki/Custom-Commands-and-GCode)
 - [Driver Timings](https://github.com/gloomyandy/RepRapFirmware/wiki/driver-timings)
-- [Preparing an ESP8266](https://github.com/gloomyandy/RepRapFirmware/wiki/ESP8266)
-- [Preparing an SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC)
-- [Updating an SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-Update)
 - [board.txt Entries](https://github.com/gloomyandy/RepRapFirmware/wiki/board.txt-configurables)
 - [Sensorless Homing and Stall Detection](https://github.com/gloomyandy/RepRapFirmware/wiki/Sensorless-Homing)
 - [User Created Guides](https://github.com/gloomyandy/RepRapFirmware/wiki/UserGuides)
 - [User Created Configs](https://github.com/gloomyandy/RepRapFirmware/wiki/UserConfigs)
 - [Connecting a BLTouch](https://github.com/gloomyandy/RepRapFirmware/wiki/bltouch)
 
-## Boards
+## LPC Specific Information
+
+- [Preparing an ESP8266 - LPC Boards](https://github.com/gloomyandy/RepRapFirmware/wiki/ESP8266-LPC)
+- [Preparing an SBC - LPC Boards](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-LPC)
+- [Updating an SBC - LPC Boards](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-Update-LPC)
+
+## STM Specific Information
+- [Preparing an ESP8266 - STM32 Boards](https://github.com/gloomyandy/RepRapFirmware/wiki/ESP8266-STM32)
+- [Preparing an SBC - STM32 Boards](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-STM32)
+
+
+## Boards - LPC
 
 - SKR v1.1
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.1-Wifi)
@@ -41,3 +49,14 @@
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/Re-Arm-Wifi)
   - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/Re-Arm-SBC)
   - [Re-Arm Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/Re-Arm-Pins)
+
+## Boards - STM32
+
+- SKR Pro v1.1 and 1.2
+  - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-Pro-Wifi)
+  - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-Pro-SBC)
+  - [SKR Pro v1.1 and 1.2 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-Pro-Pins)
+- GTR
+  - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-GTR-Wifi)
+  - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-GTR-SBC)
+  - [SKR GTR v1.0 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-GTR-Pins)

@@ -65,6 +65,7 @@ Current preprogrammed boards
 |mkssgenl_1.0|MKS SGen L v1.0|
 |rearm|ReArm|
 |smoothieboard|Smoothieboard|
+|biquskrpro_1.1|SKR Pro v1.1 and 1.2|
 
 ## UART Useable Pins
 
