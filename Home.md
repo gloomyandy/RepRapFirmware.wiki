@@ -1,6 +1,7 @@
 Welcome to the RepRapFirmware wiki!
 
-Any 3D printer board which is based on either the LPC1768 or LPC1769 is compatible with this firmware.
+Any 3D printer board which is based on either the LPC1768 or LPC1769 is compatible with this firmware.  
+Also, the SKR Pro and SKR GTR boards are supported
 
 A full list of supported boards and drivers can be found [here](https://github.com/gloomyandy/RepRapFirmware/wiki/Supported)
 
