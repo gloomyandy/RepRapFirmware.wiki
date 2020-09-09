@@ -41,7 +41,7 @@ All the SD card on the SKR Pro v1.1 and 1.2 needs is the board.txt file with the
 ```
 //Config for SKR Pro v1.1 and 1.2
 lpc.board = biquskrpro_1.1
-sbc.lpcTfrReadyPin = G.4
+sbc.lpcTfrReadyPin = F.12
 adc.prefilter.enable =true
 ```
 
