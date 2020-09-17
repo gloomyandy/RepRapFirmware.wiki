@@ -42,18 +42,6 @@ sudo apt upgrade
 
 This will install the latest software components and the latest RepRapFirmware version on your Duet 3.
 
-#### Now switch to the unstable branch
-
-```
-wget -q https://pkg.duet3d.com/duet3d.gpg
-wget -q https://pkg.duet3d.com/duet3d-unstable.list
-sudo mv duet3d.gpg /etc/apt/trusted.gpg.d/
-sudo mv duet3d-unstable.list /etc/apt/sources.list.d/duet3d-unstable.list
-sudo chown root:root /etc/apt/trusted.gpg.d/duet3d.gpg
-sudo chown root:root /etc/apt/sources.list.d/duet3d-unstable.list
-sudo rm /etc/apt/sources.list.d/duet3d.list
-```
-
 Once this is done, you can install HTTPS support for APT, update the package feeds, and install the DSF bundle:
 
 ```
