@@ -1,4 +1,4 @@
-# SKR Pro v1.1 and 1.4
+# SKR Pro v1.1 and 1.2
 
 Choose the correct corresponding firmware (firmware-wifi.bin) from [here](https://drive.google.com/drive/folders/18kmnwtFPweCl5A-vMSuI7ytNjEvhmel6?usp=sharing). Remember to rename it to firmware.bin
 
