@@ -1,6 +1,11 @@
 ## Preparing an ESP8266 - LPC Specific
 
-The image for to flash to the ESP can be found [here](https://github.com/gloomyandy/DuetWiFiSocketServer/releases).   
+### For Stable builds, the latest release can be found below
+The image for to flash to the ESP can be found [here](https://github.com/gloomyandy/DuetWiFiSocketServer/releases/latest).  
+Make sure you download DuetWifiServer.bin
+
+### For Unstable/Beta builds, the latest release can be found below
+The image for to flash to the ESP can be found [here](https://github.com/gloomyandy/DuetWiFiSocketServer/releases).  
 Make sure you download DuetWifiServer.bin
 
 It should be flashed using [esptool.py](https://github.com/espressif/esptool). Use the code below as an example. Change the Com port to match the ESP device and make sure you give the .bin file its complete file location if its not in the same folder as esptools.
