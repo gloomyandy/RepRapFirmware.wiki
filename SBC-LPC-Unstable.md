@@ -17,16 +17,36 @@ Once downloaded, use a flashing application like Win32DiskImager or baleanaEtche
 
 When the image of your choice has been flashed, the Duet 3 can be connected to via the hostname "duet3". It comes preconfigured with mDNS enabled (via avahi), SSH activated and the standard credentials "pi" and "raspberry". To set up WiFi, you can edit "wpa_supplicant.conf" on the SD card (first partition).
 
-### LPC Specific DSF - Automated Method
+### LPC Specific DSF - Manual Method
 
-LPC User PCR has very kindly writted a script that can be used to install the LPC specific changes to DSF.  
-To do so, send the following:
-
+Switch to the unstable branch as follows.  
 ```
-wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_LPC_Install_3_2.sh
-sudo chmod 755 RRF_LPC_Install_3_2.sh 
-./RRF_LPC_Install_3_2.sh
+wget -q https://pkg.duet3d.com/duet3d.gpg
+wget -q https://pkg.duet3d.com/duet3d-unstable.list
+sudo mv duet3d.gpg /etc/apt/trusted.gpg.d/
+sudo mv duet3d-unstable.list /etc/apt/sources.list.d/duet3d-unstable.list
+sudo chown root:root /etc/apt/trusted.gpg.d/duet3d.gpg
+sudo chown root:root /etc/apt/sources.list.d/duet3d-unstable.list
+sudo rm /etc/apt/sources.list.d/duet3d.list
+sudo apt update
+sudo apt upgrade
 ```
 
-This does everything from the manual section below.  
-Thats the SBC prepared and ready.
+If you are asked whether to keep your config.json or overwrite it, choose to overwrite it.
+
+Now make some LPC specific changes  
+```
+sudo systemctl Stop duetcontrolserver
+sudo nano /opt/dsf/conf/config.json
+```
+Change "SpiBufferSize": from 8096 to 4096.  
+Change "SpiTransferMode": from 0 to 3.
+
+Press ctrl+x and then type "y" then enter.
+
+Then type in
+```
+sudo systemctl Start duetcontrolserver
+```
+
+Thats it, all done.
