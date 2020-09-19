@@ -13,7 +13,7 @@
 - [User Created Guides](https://github.com/gloomyandy/RepRapFirmware/wiki/UserGuides)
 - [User Created Configs](https://github.com/gloomyandy/RepRapFirmware/wiki/UserConfigs)
 - [Connecting a BLTouch](https://github.com/gloomyandy/RepRapFirmware/wiki/bltouch)
-- [Connecting a BTT MOT-EXP V1.0](https://github.com/gloomyandy/RepRapFirmware/wiki/PCR-Driver_Adaptor)
+- [Connecting a BTT MOT-EXP V1.0](https://github.com/gloomyandy/RepRapFirmware/wiki/PCR-Driver-Adaptor)
 
 ## LPC Specific Information
 
