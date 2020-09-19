@@ -40,6 +40,7 @@ Other pin numbers. Either name can be used in the firmware (config.g).
 |1.27|ystopmax|ymax|
 |1.28|zstop|zmin|
 |1.29|zstopmaz|zmax|
+|1.30|d37|P1.30|
 |1.31|d49|P1.31|
 |2.4|e1heat|d9|
 |2.5|e0heat|d10|
