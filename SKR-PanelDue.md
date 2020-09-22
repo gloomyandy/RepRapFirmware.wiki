@@ -26,24 +26,22 @@ There are two options about how to connect a TFT display.
 
 Use the original firmware on the screen.  
 In the config file for the screen, change the baudrate to 57600.  
-In the config.g file for RRF, modify the M575 to change S1 to S3. If that line is not in your config.g file, see below.  
+In the config.g file for RRF, add the following.  
+```
+M575 P1 S3 B57600
+```
 
 ## Option 2
 
-User bcmob has modified the firmware on the above boards to allow them to work with the RRF3.
+User jimmymaddness has modified the firmware on the above boards to allow them to work with the RRF3.
 
 This would work with both the LPC version and original Duets (to be confirmed).
 
-The firmware files can be found [here](https://github.com/bcmob/BIGTREETECH-TouchScreenFirmware/tree/master/Copy%20to%20SD%20Card%20root%20directory%20to%20update%20-%20Unified%20Menu%20Material%20theme)
+The firmware files can be found [here](https://github.com/JimmymaDdness/Mks-TouchScreenFirmware-Duet)
 
 Connection to the board is the same as above and would use either the AUX1 port or TFT port on the screen depending on model.
 
-# Firmware Configuration (RRF3.01-RC12 Onwards)
-
-The functionality in the firmware has been modified for PanelDue's
-
 The following code must now be added to get them to function.
-
 ```
 M575 P1 S1 B57600
 ```
