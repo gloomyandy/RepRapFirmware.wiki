@@ -66,6 +66,7 @@ Current preprogrammed boards
 |rearm|ReArm|
 |smoothieboard|Smoothieboard|
 |biquskrpro_1.1|SKR Pro v1.1 and 1.2|
+|biqugtr_1.0|SKR GTR v1.0|
 
 ## UART Useable Pins
 
