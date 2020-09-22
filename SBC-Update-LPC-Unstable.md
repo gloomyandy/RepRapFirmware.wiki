@@ -19,10 +19,10 @@ If you are asked whether to keep your config.json or overwrite it, choose to ove
 
 Now make some LPC specific changes  
 ```
-sudo systemctl Stop duetcontrolserver
+sudo systemctl stop duetcontrolserver
 sudo nano /opt/dsf/conf/config.json
 ```
-Change "SpiBufferSize": from 8096 to 4096.  
+Change "SpiBufferSize": from 8192 to 4096.  
 Change "SpiTransferMode": from 0 to 3.
 
 Press ctrl+x and then type "y" then enter.
