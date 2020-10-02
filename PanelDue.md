@@ -1,6 +1,6 @@
-# Connecting a PanelDue to an SKR v1.3 and v1.4
+# Connecting a PanelDue
 
-It is possible to connect a PanelDue to an SKR board.
+It is possible to connect a PanelDue to any of the boards with a TFT header (either 4 pin or 5 pin).
 
 To do so, 4 pins of the 5 pin TFT header are to be used. 
 Pinouts of both boards have been included below.
@@ -33,7 +33,7 @@ M575 P1 S3 B57600
 
 ## Option 2
 
-User jimmymaddness has modified the firmware on the above boards to allow them to work with the RRF3.
+User jimmymaddness has modified the firmware (originaly modified by bcmob [here](https://github.com/bcmob/BIGTREETECH-TouchScreenFirmware)) on the above screens to allow them to work with the RRF3.
 
 This would work with both the LPC version and original Duets (to be confirmed).
 
@@ -43,7 +43,7 @@ Connection to the board is the same as above and would use either the AUX1 port 
 
 The following code must now be added to get them to function.
 ```
-M575 P1 S1 B57600
+M575 P1 S3 B57600
 ```
 
 # Board.txt Configuration
@@ -54,3 +54,17 @@ serial.aux.rxTxPins = {0.3, 0.2}
 ```
 
 *This cannot be used in conjunction with DWC based updating of the ESP firmware on the SKR v1.3*
+
+# Connecting a flymaker 4.3" or 7" reprap screen.
+
+![image](https://i.ibb.co/r2jNKS0/20201001-181455.jpg)  
+Please note the pinout of 5v (connected to NC), TX, RX and 0v.  
+The cable that is supplied is equipped with the correct connection for a duet board, so the plug will need changing to fit these boards. Remember to make sure that TX and RX are swapped.  
+Make sure you have the following in your board.txt for an LPC based board.  
+```
+serial.aux.rxTxPins = {0.3, 0.2}
+```  
+Add the following for your config.g  
+```
+M575 P1 S0 B57600
+```

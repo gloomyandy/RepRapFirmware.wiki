@@ -14,6 +14,7 @@
 - [User Created Configs](https://github.com/gloomyandy/RepRapFirmware/wiki/UserConfigs)
 - [Connecting a BLTouch](https://github.com/gloomyandy/RepRapFirmware/wiki/bltouch)
 - [Connecting a BTT MOT-EXP V1.0](https://github.com/gloomyandy/RepRapFirmware/wiki/PCR-Driver-Adaptor)
+- [Connecting a PanelDue, TFT or Flymaker Screen](https://github.com/gloomyandy/RepRapFirmware/wiki/PanelDue)
 
 ## LPC Specific Information
 
@@ -36,7 +37,6 @@
 - SKR v1.3 and 1.4
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-Wifi)
   - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-SBC)
-  - [Connecting a PanelDue or TFT](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-PanelDue)
   - [SKR v1.3 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.3-Pins)
   - [SKR v1.4 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.4-Pins)
 - MKS Sbase v1.3
