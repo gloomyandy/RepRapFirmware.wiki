@@ -15,11 +15,11 @@ Close VSCode
 Download the following github repositories.  
 - [RRFBuild](https://github.com/gloomyandy/RRFBuild) - The main project for building
 - [RepRapFirmware](https://github.com/gloomyandy/RepRapFirmware/tree/v3.02-dev-unified) - the main RRF source code 
-- [RRFLibraries]https://github.com/gloomyandy/RRFLibraries/tree/v3.02-dev-unified) - Support libraries for RRF 
-- [CoreLPC]https://github.com/gloomyandy/CoreLPC/tree/v3.02-dev-unified) - MCU specific support for LPC builds 
-- [CoreSTM32F4]https://github.com/gloomyandy/CoreSTM32F4) - MCU specific support for STM32F4 builds 
-- [FreeRTOS]https://github.com/gloomyandy/FreeRTOS) - RTOS support package 
-- [DuetWifiSocketServer]https://github.com/gloomyandy/DuetWiFiSocketServer) - WiFi interface 
+- [RRFLibraries](https://github.com/gloomyandy/RRFLibraries/tree/v3.02-dev-unified) - Support libraries for RRF 
+- [CoreLPC](https://github.com/gloomyandy/CoreLPC/tree/v3.02-dev-unified) - MCU specific support for LPC builds 
+- [CoreSTM32F4](https://github.com/gloomyandy/CoreSTM32F4) - MCU specific support for STM32F4 builds 
+- [FreeRTOS](https://github.com/gloomyandy/FreeRTOS) - RTOS support package 
+- [DuetWifiSocketServer](https://github.com/gloomyandy/DuetWiFiSocketServer) - WiFi interface 
 
 Unzip all of the repositories into the RRFBuild folder, ensuring that the branch name is removed from each of the folders.  
 The resulting structure should look like this.  
