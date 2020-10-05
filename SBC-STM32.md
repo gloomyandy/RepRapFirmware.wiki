@@ -17,7 +17,21 @@ Once downloaded, use a flashing application like Win32DiskImager or baleanaEtche
 
 When the image of your choice has been flashed, the Duet 3 can be connected to via the hostname "duet3". It comes preconfigured with mDNS enabled (via avahi), SSH activated and the standard credentials "pi" and "raspberry". To set up WiFi, you can edit "wpa_supplicant.conf" on the SD card (first partition).
 
-## Prepare the Raspberry Pi - Unstable/Beta Builds
+### Automated Method
+
+PCR has very kindly writted a script that can be used to update the LPC specific changes to DSF.  
+To do so, send the following:
+
+```
+wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_LPC_3_2.sh
+sudo chmod 755 RRF_LPC_3_2.sh
+./RRF_LPC_3_2.sh
+```
+
+This does everything from the manual section below.  
+Finally, update the firmware on your STM board.
+
+## Manual Method
 
 Follow the instructions as above but switch to the unstable channel is required. SSH into your SBC and follow the instructions below
 
