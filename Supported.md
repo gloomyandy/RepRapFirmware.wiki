@@ -1,3 +1,8 @@
+## Ethernet Builds
+
+Native ethernet ports on LPC boards will not receive any updates past 3.1.1.  
+It will still be possible to use the boards using Wifi or an SBC.  
+
 ## LPC Boards with native support
 There are a number of boards which have configurations pre-configured. They are
 
