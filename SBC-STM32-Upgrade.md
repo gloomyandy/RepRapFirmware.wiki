@@ -11,7 +11,9 @@ sudo apt upgrade
 
 ## Roll back the Raspberry Pi - Unstable/Beta to Build 3.2 Beta 1
 
-Follow the instructions as above but switch to the unstable channel is required. SSH into your SBC and follow the instructions below
+Follow the instructions as above but switch to the unstable channel is required.  
+Downgrade the firmware on the STM32 board first.  
+SSH into your SBC and follow the instructions below
 
 ```
 sudo apt update
