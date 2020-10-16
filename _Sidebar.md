@@ -16,6 +16,7 @@
 - [Connecting a BLTouch](https://github.com/gloomyandy/RepRapFirmware/wiki/bltouch)
 - [Connecting a BTT MOT-EXP V1.0](https://github.com/gloomyandy/RepRapFirmware/wiki/PCR-Driver-Adaptor)
 - [Connecting a PanelDue, TFT or Flymaker Screen](https://github.com/gloomyandy/RepRapFirmware/wiki/PanelDue)
+- [Connecting a Smart Effector](https://github.com/gloomyandy/RepRapFirmware/wiki/Smart-Effector)
 - [Firmware Build Instructions](https://github.com/gloomyandy/RepRapFirmware/wiki/build-instructions)
 
 ## LPC Specific Information
