@@ -3,6 +3,7 @@
 ## RepRapFirmware for LPC and STM32 Boards
 
 - [[Home]]
+- [Support](https://github.com/gloomyandy/RepRapFirmware/wiki/Support)
 - [Supported Boards and Drivers](https://github.com/gloomyandy/RepRapFirmware/wiki/Supported)
 - [Getting Started with RRF3](https://github.com/gloomyandy/RepRapFirmware/wiki/Getting-Started---RRF3)
 - [Differences to DC42's RRF3](https://github.com/gloomyandy/RepRapFirmware/wiki/Differences)
@@ -28,6 +29,7 @@
 ## STM Specific Information
 - [Preparing an ESP8266 - STM32 Boards](https://github.com/gloomyandy/RepRapFirmware/wiki/ESP8266-STM32)
 - [Preparing an SBC - STM32 Boards](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-STM32)
+- [Updating an SBC - STM32 Boards](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-STM32-Upgrade)
 
 ## Boards - LPC
 
