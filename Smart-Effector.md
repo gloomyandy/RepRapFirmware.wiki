@@ -4,7 +4,7 @@ It is possible to connect the [Smart Effector](https://duet3d.dozuki.com/Wiki/Sm
 
 ## Wiring
 
-[!image](https://d17kynu4zpq5hy.cloudfront.net/igi/duet3d/iF3XhAWQZk6IZFkH.large)  
+![image](https://d17kynu4zpq5hy.cloudfront.net/igi/duet3d/iF3XhAWQZk6IZFkH.large)  
 The Smart Effector can work off both 3.3v and 5v. The LPC and STM32 boards typically only have 5v available in an easy to use place.  
 The Z Probe Mod pin is only required to be connected if you need to adjust the sensitivity, which in normal circumstances won't be required.
 
