@@ -1,6 +1,8 @@
 ## Preparing an ESP8266 - LPC Specific
 
 ### For Stable builds, the latest release can be found below
+An ESP-01 **cannot be used** with RRF.  
+
 The image for to flash to the ESP can be found [here](https://github.com/gloomyandy/DuetWiFiSocketServer/releases/latest).  
 Make sure you download DuetWifiServer.bin
 
