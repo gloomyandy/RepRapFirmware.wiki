@@ -25,7 +25,7 @@ Below is a photo of a modified board.
 
 ### BOM
 
-* 1 x nodemcu ESP8266 oe Wemos D1 mini
+* 1 x nodemcu ESP8266 or Wemos D1 mini
 * 3 x 47R resistor
 * 1 x 470R resistor
 * 3 x 2200R resistor
