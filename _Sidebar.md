@@ -3,7 +3,8 @@
 ## RepRapFirmware for LPC and STM32 Boards
 
 - [[Home]]
-- [Support](https://github.com/gloomyandy/RepRapFirmware/wiki/Support)
+- [Getting Support](https://github.com/gloomyandy/RepRapFirmware/wiki/Support)
+- [FAQ](https://github.com/gloomyandy/RepRapFirmware/wiki/FAQ)
 - [Supported Boards and Drivers](https://github.com/gloomyandy/RepRapFirmware/wiki/Supported)
 - [Getting Started with RRF3](https://github.com/gloomyandy/RepRapFirmware/wiki/Getting-Started---RRF3)
 - [Differences to DC42's RRF3](https://github.com/gloomyandy/RepRapFirmware/wiki/Differences)
