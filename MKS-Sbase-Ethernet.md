@@ -1,5 +1,6 @@
 # MKS Sbase v1.3
 
+This is only supported up to RRF version 3.1.1-14. There will be no further releases that support the onboard ethernet port.  
 Choose the correct corresponding firmware (firmware-eth-notmc.bin) from [here](https://github.com/gloomyandy/RepRapFirmware/releases). Remember to rename it to firmware.bin
 
 ## Ethernet
