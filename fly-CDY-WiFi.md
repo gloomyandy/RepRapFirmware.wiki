@@ -12,8 +12,8 @@ Follow the instructions on [Getting Started with RRF3](https://github.com/gloomy
 You will also need a board.txt file in the sys folder. Below are the contents that should be used. If using this with an SKR v1.3, change the lpc.board value to biquskr_1.3
 
 ```
-//Config for BIQU SKR v1.4
-lpc.board = biquskr_1.4
+//Config for fly-CDY
+lpc.board = fly_cdy
 //wifi pins
 8266wifi.espDataReadyPin = 0.28;
 8266wifi.lpcTfrReadyPin = 2.7;
