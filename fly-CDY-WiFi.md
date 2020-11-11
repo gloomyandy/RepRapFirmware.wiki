@@ -1,0 +1,45 @@
+# fly-CDY
+
+This board is very unique in that it has been created as a reprapfirmware board first and foremost.  
+That means than unlike other LPC based board, an ESP8266 has been provided on board, no adapter required.  
+
+### Prepare the SD Card
+
+Follow the instructions on [Getting Started with RRF3](https://github.com/gloomyandy/RepRapFirmware/wiki/Getting-Started---RRF3)
+
+### Board.txt file
+
+You will also need a board.txt file in the sys folder. Below are the contents that should be used. If using this with an SKR v1.3, change the lpc.board value to biquskr_1.3
+
+```
+//Config for BIQU SKR v1.4
+lpc.board = biquskr_1.4
+//wifi pins
+8266wifi.espDataReadyPin = 0.28;
+8266wifi.lpcTfrReadyPin = 2.7;
+8266wifi.espResetPin = 2.6;
+adc.prefilter.enable = true
+8266wifi.serialRxTxPins = { 0.1, 0.0 } ;
+```
+
+If using TMC22XX drivers (thats either the TMC2208 or TMC2209), the following line must also be added to the board.txt file
+```
+stepper.numSmartDrivers = X
+```
+Where X is the number of drivers fitted. The drivers must be continuous and start at unit 0. So, for the SKR board, if you have say 3 TMC2208s and 1 other driver, the 2208s must be in slots 0, 1, 2 and the remainiong driver in slot 3 or 4. You can use RRF to assign any of those slots to an axis/extruder.
+
+### Final Setup
+
+Once connected, power up the board using 12-24v and connect to the USB port on the board. Using a program such as [termite](https://www.compuphase.com/software_termite.htm), connect to the board. Then type in the following
+
+```
+M552 S0
+M587 S"your SSID" P"your password"
+M552 S1
+```
+
+**DO NOT USE PRONTERFACE** it will convert all text to upper case. If you really must, please do the following. If you wanted to use “PassWord”, you would write P”P’a’s’sW’o’r’d” with the ‘ indicating the following letter should be lower case. Explanation [here](https://duet3d.dozuki.com/Wiki/Gcode#Section_M587_Add_WiFi_host_network_to_remembered_list_or_list_remembered_networks).
+
+The blue light on the wifi chip shoould then flash blue and will go solid when a connection has been established. The ip address will be shown on the serial connection. It is also possible to type just M552 to get the current ip address reported back.
+
+The final thing to do is add the line “M552 S1” to your config file. This can be done through the web interface. This just ensures that the wifi connection is started at start up. There is no need to add the M587 command as this is written permanently to the flash of the ESP chip.
