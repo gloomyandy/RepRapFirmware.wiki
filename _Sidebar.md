@@ -56,6 +56,8 @@
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/Re-Arm-Wifi)
   - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/Re-Arm-SBC)
   - [Re-Arm Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/Re-Arm-Pins)
+- fly-CDY
+  - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/fly-CDY-Wifi)
 
 ## Boards - STM32
 

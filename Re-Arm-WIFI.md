@@ -57,7 +57,7 @@ adc.prefilter.enable = true
 
 ### Final Setup
 
-Once connected, power up the MKS Sbase board using 12-24v and connect to the USB port on the board. Using a program such as [termite](https://www.compuphase.com/software_termite.htm), connect to the board. Then type in the following
+Once connected, power up the board using 12-24v and connect to the USB port on the board. Using a program such as [termite](https://www.compuphase.com/software_termite.htm), connect to the board. Then type in the following
 
 ```
 M552 S0
