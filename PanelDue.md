@@ -18,6 +18,13 @@ Also make sure that the jumper on the NPWR header is between NPWR and +5V.
 
 ![image](https://i.ibb.co/smwBGKF/skr-1-4.png)
 
+## BTT GTR
+
+Add the following to the board.txt file.  
+```
+serial.aux.rxTxPins = {PD_9, PD_8}
+```  
+
 # Connecting a TFT24, TFT28, TFT32 or TFT35
 
 There are two options about how to connect a TFT display.
