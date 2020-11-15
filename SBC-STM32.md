@@ -31,3 +31,26 @@ sudo chown root:root /etc/apt/sources.list.d/duet3d-unstable.list
 sudo rm /etc/apt/sources.list.d/duet3d.list
 sudo apt update
 ```
+Then install the appropriate version of the Duet Control Software for the version of the firmware you want to use.  
+
+## Installing Unstable Build 3.2 Beta 2
+
+Follow the instructions as above but switch to the unstable channel if required.  
+Downgrade the firmware on the STM32 board first.  
+SSH into your SBC and follow the instructions below
+
+```
+sudo apt update
+sudo apt-get install duetsoftwareframework=3.2.0-beta2 duetcontrolserver=3.2.0-beta2 duetruntime=3.2.0-beta2 duetsd=1.1.0 duetsoftwareframework=3.2.0 duettools=3.2.0-beta2 duetwebcontrol=3.2.0-beta2 duetwebserver=3.2.0-beta2 reprapfirmware=3.2.0-beta2-1
+```
+
+## Installing Unstable Build 3.2 Beta 1
+
+Follow the instructions as above but switch to the unstable channel if required.  
+Downgrade the firmware on the STM32 board first.  
+SSH into your SBC and follow the instructions below
+
+```
+sudo apt update
+sudo apt-get install duetsoftwareframework=3.2.0-beta1+1 duetcontrolserver=3.2.0-beta1+1 duetsd=1.0.7 duettools=3.2.0-beta1+1 duetwebserver=3.2.0-beta1 duetwebcontrol=3.2.0-beta1+2 reprapfirmware=3.2.0-beta1+1-1 duetruntime=3.2.0-beta1+1
+```
