@@ -30,5 +30,4 @@ sudo chown root:root /etc/apt/trusted.gpg.d/duet3d.gpg
 sudo chown root:root /etc/apt/sources.list.d/duet3d-unstable.list
 sudo rm /etc/apt/sources.list.d/duet3d.list
 sudo apt update
-sudo apt upgrade
 ```
