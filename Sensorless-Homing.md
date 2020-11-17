@@ -1,9 +1,11 @@
 ## Sensorless Homing and Stall Detection
 
 Sensorless homing and stall detection is now functional for the TMC2209's. This is supported on the following boards.
-*SKR 1.3
-*SKR 1.4
-*MKS SGen L
+* SKR 1.3
+* SKR 1.4
+* MKS SGen L
+* SKR Pro
+* SKR GTR
 
 Getting stall detection working can be tricky and sensorless homing will almost certainly require some tuning.  
 **One thing to note is that the TMC2209 only supports stall detection when using Stealthchop mode so take care to make sure that is enabled and that the stealthchop/spreadcycle threshold is not set to too low a speed.**  
