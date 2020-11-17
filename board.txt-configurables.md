@@ -68,7 +68,7 @@ Current preprogrammed boards
 |smoothieboard|Smoothieboard|
 |biquskrpro_1.1|SKR Pro v1.1 and 1.2|
 |biqugtr_1.0|SKR GTR v1.0|
-|fly_CDY|fly-CDY|
+|fly_cdy|fly-CDY|
 
 ## UART Useable Pins
 
