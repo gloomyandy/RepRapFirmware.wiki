@@ -63,10 +63,12 @@ Current preprogrammed boards
 |mbed|For the mbed developer board|
 |mkssbase_1.3|MKS Sbase v1.3|
 |mkssgenl_1.0|MKS SGen L v1.0|
+|mkssgenl_2.0|MKS SGen L v2.0|
 |rearm|ReArm|
 |smoothieboard|Smoothieboard|
 |biquskrpro_1.1|SKR Pro v1.1 and 1.2|
 |biqugtr_1.0|SKR GTR v1.0|
+|fly_CDY|fly-CDY|
 
 ## UART Useable Pins
 
