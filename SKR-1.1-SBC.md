@@ -29,7 +29,7 @@ The table below shows the pins required on the SBC and what they are connected t
 | 19/BCM10/SPI0 Mosi   | 0.18          | 100R             |
 | 24/BCM8/SPIO CE0   | 0.16          | 100R             |
 | 22/BCM25  | 1.31          | 100R             |
-| 6/GND   | GND on EXP2          | None             |
+| 6/GND   | GND on EXP1          | None             |
 
 Don't power the raspberry pi from the SKR. Either us a 12/24v to 5v step down transformer or power the pi from the micro usb or usb-c port.
 
