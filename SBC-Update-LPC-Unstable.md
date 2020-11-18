@@ -1,14 +1,42 @@
 ## Updating a working SBC - LPC Specific - Unstable/Beta Builds
 
-### Automated Method
+### LPC Specific DSF - Automated Method - 3.2 Beta 1
 
 PCR has very kindly writted a script that can be used to update the LPC specific changes to DSF.  
 To do so, send the following:
 
 ```
-wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_LPC_3_2.sh
-sudo chmod 755 RRF_LPC_3_2.sh
-./RRF_LPC_3_2.sh
+wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_1.sh
+sudo chmod 755 RRF_LPC_3_2_Beta_1.sh
+./RRF_LPC_3_2_Beta_1.sh
+```
+
+This does everything from the manual section below.  
+Finally, update the firmware on your LPC board.
+
+### LPC Specific DSF - Automated Method - 3.2 Beta 2
+
+PCR has very kindly writted a script that can be used to update the LPC specific changes to DSF.  
+To do so, send the following:
+
+```
+wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_2.sh
+sudo chmod 755 RRF_LPC_3_2_Beta_2.sh
+./RRF_LPC_3_2_Beta_2.sh
+```
+
+This does everything from the manual section below.  
+Finally, update the firmware on your LPC board.
+
+### LPC Specific DSF - Automated Method - 3.2 Beta 3.2
+
+PCR has very kindly writted a script that can be used to update the LPC specific changes to DSF.  
+To do so, send the following:
+
+```
+wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_3.2.sh
+sudo chmod 755 RRF_LPC_3_2_Beta_3.2.sh
+./RRF_LPC_3_2_Beta_3.2.sh
 ```
 
 This does everything from the manual section below.  

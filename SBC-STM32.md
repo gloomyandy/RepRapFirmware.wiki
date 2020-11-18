@@ -33,6 +33,13 @@ sudo apt update
 ```
 Then install the appropriate version of the Duet Control Software for the version of the firmware you want to use.  
 
+## Installing Unstable Build 3.2 Beta 3.2
+
+```
+sudo apt update
+sudo apt upgrade
+```
+
 ## Installing Unstable Build 3.2 Beta 2
 
 ```
