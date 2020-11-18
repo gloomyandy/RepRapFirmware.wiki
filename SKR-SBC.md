@@ -29,7 +29,7 @@ The table below shows the pins required on the SBC and what they are connected t
 | 19/BCM10/SPI0 Mosi   | 0.18          | 100R             |
 | 24/BCM8/SPIO CE0   | 0.16          | 100R             |
 | 22/BCM25  | 1.31          | 100R             |
-| 6/GND   | GND on EXP2          | None             |
+| 6/GND   | GND on EXP1          | None             |
 
 (The wiki used to have pin 0.28 for 22/BCM25. Either 0.28 or 1.31 can be used. 1.31 is now prefered as its on the same header as the other pins).
 
