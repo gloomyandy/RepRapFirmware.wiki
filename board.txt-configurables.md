@@ -13,7 +13,7 @@ Anything entered in the board.txt file takes precidence over what is set in the 
 |stepper.directionPins|stepper.directionPins = { 0.5,0.11,0.20,0.22,2.13}|Sets the driver direction pins in the order 0, 1, 2, 3 and 4|
 |stepper.digipotFactor|stepper.digipotFactor = 113.33|Sets the output current for a built in driver as a factor of 255 against max current|
 |stepper.TmcUartPin|stepper.TmcUartPin = {1.10,1.9,1.8,1.4,1.1}|Sets the pin numbers used for communications with TMC22XX drivers using a UART interface|
-|stepper.numSmartDriver|stepper.numSmartDriver = 3|Sets the number of TMC22XX drivers installed between 1 and 5. Drivers must be installed from drive 0|
+|stepper.numSmartDrivers|stepper.numSmartDrivers = 3|Sets the number of TMC22XX drivers installed between 1 and 5. Drivers must be installed from drive 0|
 |stepper.TmcDiagPins|stepper.TmcDiagPins = {1.29, 1.28}|Sets the stall detection diag pins. Typically same pin as the endstop pin|
 |heat.tempSensePins|heat.tempSensePins = {0.25,0.23}|Sets the temperature sensor pins starting with the bed. Accepts a maximum of 3 entries|
 |heat.spiTempSensorCSPins|heat.spiTempSensorCSPins = {1.21, NoPin}|Sets the SPI temperature sensor chip select pin. LPC accepts a maximum of 2 sensors. Either 0, 1 or 2. Can be set to 255 to indicate no channel to be used|
