@@ -3,8 +3,9 @@
 ### For Stable builds, the latest release can be found below
 An ESP-01 **cannot be used** with RRF.  
 
-The image for to flash to the ESP can be found [here](https://github.com/gloomyandy/DuetWiFiSocketServer/releases/latest).  
-Make sure you download DuetWifiServer.bin
+The image for to flash to the ESP can be found [here](https://github.com/gloomyandy/DuetWiFiSocketServer/releases/tag/v1.23-02).  
+Make sure you download DuetWifiServer.bin  
+RRF 3.1.1 is only compatible with DuetWifiServer 1.23  
 
 ### For Unstable/Beta builds, the latest release can be found below
 The image for to flash to the ESP can be found [here](https://github.com/gloomyandy/DuetWiFiSocketServer/releases).  
