@@ -6,7 +6,7 @@ PCR has very kindly writted a script that can be used to update the LPC specific
 To do so, send the following:
 
 ```
-wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_1.sh
+wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_1.sh
 sudo chmod 755 RRF_LPC_3_2_Beta_1.sh
 ./RRF_LPC_3_2_Beta_1.sh
 ```
@@ -20,7 +20,7 @@ PCR has very kindly writted a script that can be used to update the LPC specific
 To do so, send the following:
 
 ```
-wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_2.sh
+wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_2.sh
 sudo chmod 755 RRF_LPC_3_2_Beta_2.sh
 ./RRF_LPC_3_2_Beta_2.sh
 ```
@@ -34,7 +34,7 @@ PCR has very kindly writted a script that can be used to update the LPC specific
 To do so, send the following:
 
 ```
-wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_3.2.sh
+wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_3.2.sh
 sudo chmod 755 RRF_LPC_3_2_Beta_3.2.sh
 ./RRF_LPC_3_2_Beta_3.2.sh
 ```
