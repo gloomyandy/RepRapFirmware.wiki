@@ -40,12 +40,10 @@ M575 P1 S3 B57600
 
 ## Option 2
 
-User jimmymaddness has modified the firmware (originaly modified by bcmob [here](https://github.com/bcmob/BIGTREETECH-TouchScreenFirmware)) on the above screens to allow them to work with the RRF3.  
+User jimmymaddness has modified the firmware (originaly modified by bcmob [here](https://github.com/bcmob/BIGTREETECH-TouchScreenFirmware)) on the above screens to allow them to work with the RRF3. The firmware files can be found [here](https://github.com/JimmymaDdness/Mks-TouchScreenFirmware-Duet)  
 User thro42 has forked jimmymaddness's fork to also allow access to the macros. It is available [here](https://github.com/Thro42/BTT-SOVOL-TouchScreenFirmware-Duet).  
 
 This would work with both the LPC version and original Duets (to be confirmed).
-
-The firmware files can be found [here](https://github.com/JimmymaDdness/Mks-TouchScreenFirmware-Duet)
 
 Connection to the board is the same as above and would use either the AUX1 port or TFT port on the screen depending on model.
 
