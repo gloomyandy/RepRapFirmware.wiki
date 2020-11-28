@@ -1,6 +1,6 @@
 # SKR GTR v1.0
 
-Choose the correct corresponding firmware (firmware-wifi.bin) from [here](https://drive.google.com/drive/folders/18kmnwtFPweCl5A-vMSuI7ytNjEvhmel6?usp=sharing). Remember to rename it to firmware.bin
+Choose the correct corresponding firmware (firmware-wifi.bin) from [here](https://github.com/gloomyandy/RepRapFirmware/releases). Remember to rename it to firmware.bin
 
 ## Wifi
 
