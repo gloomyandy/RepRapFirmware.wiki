@@ -19,7 +19,7 @@ When the image of your choice has been flashed, the Duet 3 can be connected to v
 
 ## Prepare the Raspberry Pi - Latest Unstable/Beta Builds
 
-Follow the instructions as above but switch to the unstable channel is required. SSH into your SBC and follow the instructions below
+Follow the instructions as above but switch to the unstable channel is required. This only needs to be done once. SSH into your SBC and follow the instructions below
 
 ```
 wget -q https://pkg.duet3d.com/duet3d.gpg
@@ -80,11 +80,13 @@ sudo apt install \
 ## Installing Unstable Build 3.2 Beta 2
 
 ```
+sudo apt update
 sudo apt-get install duetsoftwareframework=3.2.0-beta2 duetcontrolserver=3.2.0-beta2 duetruntime=3.2.0-beta2 duetsd=1.1.0 duetsoftwareframework=3.2.0-beta2 duettools=3.2.0-beta2 duetwebcontrol=3.2.0-beta2 duetwebserver=3.2.0-beta2 reprapfirmware=3.2.0-beta2-1
 ```
 
 ## Installing Unstable Build 3.2 Beta 1
 
 ```
+sudo apt update
 sudo apt-get install duetsoftwareframework=3.2.0-beta1+1 duetcontrolserver=3.2.0-beta1+1 duetsd=1.0.7 duettools=3.2.0-beta1+1 duetwebserver=3.2.0-beta1 duetwebcontrol=3.2.0-beta1+2 reprapfirmware=3.2.0-beta1+1-1 duetruntime=3.2.0-beta1+1
 ```
