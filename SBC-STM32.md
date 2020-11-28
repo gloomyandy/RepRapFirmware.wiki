@@ -33,11 +33,48 @@ sudo apt update
 ```
 Then install the appropriate version of the Duet Control Software for the version of the firmware you want to use.  
 
+As we generally lag slightly behind the duet releases, it is suggested to "hold" the duet software. This will allow you to run sudo apt upgrade without having to worry about the duet software getting updated when you don't want it to. This can be achieved by running the following.  
+```
+sudo apt-mark hold \
+    duetsoftwareframework \
+    duetcontrolserver \
+    duetruntime \
+    duetsd \
+    duetsoftwareframework \
+    duettools \
+    duetwebcontrol \
+    duetwebserver \
+    reprapfirmware
+```
+The below updating to the specific version functions without having to "unhold" the duet software.  
+If you any reason you want to remove the "hold", run the following.  
+```
+sudo apt-mark unhold \
+    duetsoftwareframework \
+    duetcontrolserver \
+    duetruntime \
+    duetsd \
+    duetsoftwareframework \
+    duettools \
+    duetwebcontrol \
+    duetwebserver \
+    reprapfirmware
+```
+
 ## Installing Unstable Build 3.2 Beta 3.2
 
 ```
 sudo apt update
-sudo apt upgrade
+sudo apt install \
+    duetsoftwareframework=3.2.0-beta3 \
+    duetcontrolserver=3.2.0-beta3 \
+    duetruntime=3.2.0-beta3 \
+    duetsd=1.1.0 \
+    duetsoftwareframework=3.2.0-beta3 \
+    duettools=3.2.0-beta3 \
+    duetwebcontrol=3.2.0-beta3 \
+    duetwebserver=3.2.0-beta3 \
+    reprapfirmware=3.2.0-beta3-1
 ```
 
 ## Installing Unstable Build 3.2 Beta 2
