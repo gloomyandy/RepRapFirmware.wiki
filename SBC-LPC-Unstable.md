@@ -2,7 +2,7 @@
 
 A Raspberry Pi 3/3+/4 is recommended (Raspberry Pi Zero and lower than a 3 (i.e. the original and 2b) are not supported)
 
-## Prepare the Raspberry Pi - These instructions should only be used with RRF3.01-RC6 onwards
+## Prepare the Raspberry Pi
 
 DuetPi is the official Debian image based on Raspbian that is customised for the Duet 3. If you are not very familiar with the Raspberry Pi, it is strongly recommended to use it instead of the stock Raspbian image.
 
