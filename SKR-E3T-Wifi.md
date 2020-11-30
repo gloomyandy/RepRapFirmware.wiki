@@ -48,7 +48,7 @@ You will also need a board.txt file in the sys folder. Below are the contents th
 
 ```
 //Config for SKR E3 Turbo
-lpc.board = skr_e3t
+lpc.board = biquskr_e3t
 //wifi pins
 8266wifi.espDataReadyPin = 0.19
 8266wifi.lpcTfrReadyPin = 0.20
