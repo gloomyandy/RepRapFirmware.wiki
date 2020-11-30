@@ -47,7 +47,7 @@ Follow the instructions on [Getting Started with RRF3](https://github.com/gloomy
 You will also need a board.txt file in the sys folder. Below are the contents that should be used.
 
 ```
-//Config for BIQU SKR v1.4
+//Config for SKR E3 Turbo
 lpc.board = skr_e3t
 //wifi pins
 8266wifi.espDataReadyPin = 0.19
