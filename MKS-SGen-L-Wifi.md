@@ -6,6 +6,8 @@ Choose the correct corresponding firmware (firmware-wifi.bin) from [here](https:
 
 I’ve used a nodemcu ESP8266 with USB programming as it already 5v tolerant and it allows for updating via USB.
 
+If you would prefer a PCB connected to the board, user PCR has created a wifi board that is compatible with the MKS SGen L. It can be purchased on tindie [here](https://www.tindie.com/products/pcr/reprapfirmware-wifi-adapter-for-skrsgen-jumper/) 
+
 ### BOM
 
 * 1 x nodemcu ESP8266 or Wemos D1 mini
@@ -35,8 +37,6 @@ The table below shows the pins required on the ESP and what they are connected t
 | LPC_DATA_Ready/GPIO4   | 1.30          | None            |
 | VIN(5v)   | 5v on EXP1          | None             |
 | GND   | GND on EXP1          | 2200R to RST             |
-
-If you would prefer a PCB connected to the board, user PCR has created a wifi board that is compatible with the MKS SGen L. It can be purchased on tindie [here](https://www.tindie.com/products/pcr/reprapfirmware-wifi-adapter-for-skrsgen-jumper/) 
 
 ### Prepare the SD Card
 

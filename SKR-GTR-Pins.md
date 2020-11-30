@@ -1,8 +1,12 @@
-# SKR GTR V1.0 Pin names
+# SKR GTR + M5 V1.0 Pin names
 
 ## SKR GTR v1.0 Pinout Diagram
 
 ![image](https://i.ibb.co/2dC9nsQ/GTR-1-0.png)
+
+## SKR M5 v1.0 Pinout Diagram
+
+![image](https://i.ibb.co/M7GT9h7/BTT-M5.png)
 
 ## SKR GTR v1.0 Pins in Firmware
 

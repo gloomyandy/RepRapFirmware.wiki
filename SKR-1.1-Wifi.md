@@ -36,7 +36,6 @@ The table below shows the pins required on the ESP and what they are connected t
 | VIN(5v)   | 5v on EXP1          | None             |
 | GND   | GND on EXP1          | 2200R to RST             |
 
-
 ### Prepare the SD Card
 
 Follow the instructions on [Getting Started with RRF3](https://github.com/gloomyandy/RepRapFirmware/wiki/Getting-Started---RRF3)

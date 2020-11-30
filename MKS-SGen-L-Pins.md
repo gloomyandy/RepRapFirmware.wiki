@@ -48,8 +48,8 @@ Other pin numbers. Either name can be used in the firmware (config.g).
 |1.31|P1.31|-|
 |2.0|servo1|P2.0|
 |2.4|fan0|fan|
-|2.6|e1heat|he1|
 |2.5|bed|-|
+|2.6|e1heat|he1|
 |2.7|e0heat|he0|
 |3.25|P3.25|-|
 |3.26|P3.26|-|

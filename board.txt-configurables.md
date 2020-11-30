@@ -45,6 +45,7 @@ Anything entered in the board.txt file takes precidence over what is set in the 
 |adc.prefilter.enable|adc.prefilter.enable = true|This enables or disables the analogue to digital converter filter. Can be either true or false|
 |adc.preFilter.numberSamples|adc.preFilter.numberSamples = 8|This sets the number of samples to be used to get each value. The larger the value, the smoother the value but lag may also be introduced. The default is 8|
 |adc.preFilter.sampleRate|adc.preFilter.sampleRate = 10000|This sets the analogue to digital converter sample rate in Hz|
+|led.neopixelPin|led.neopixelPin = {1.24}|This sets the output pin for neopixel control|
 
 ## lpc.board Types
 
@@ -69,6 +70,7 @@ Current preprogrammed boards
 |biquskrpro_1.1|SKR Pro v1.1 and 1.2|
 |biqugtr_1.0|SKR GTR v1.0|
 |fly_cdy|fly-CDY|
+|skr_e3t|SKR E3 Turbo|
 
 ## UART Useable Pins
 

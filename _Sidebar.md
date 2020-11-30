@@ -44,6 +44,9 @@
   - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-SBC)
   - [SKR v1.3 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.3-Pins)
   - [SKR v1.4 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.4-Pins)
+- SKR E3 Turbo
+  - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-E3T-Wifi)
+  - [SKR E3 Turbo Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-E3T-Pins)
 - MKS Sbase v1.3
   - [Connecting via Ethernet](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-Sbase-Ethernet)
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-Sbase-Wifi)
@@ -52,12 +55,17 @@
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-SGen-L-Wifi)
   - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-SGen-L-SBC)
   - [MKS SGen L v1.0 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-SGen-L-Pins)
+- MKS SGen L v2.0
+  - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-SGen-L-V2-Wifi)
+  - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-SGen-L-V2-SBC)
+  - [MKS SGen L v2.0 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-SGen-L-V2-Pins)
 - Re-Arm
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/Re-Arm-Wifi)
   - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/Re-Arm-SBC)
   - [Re-Arm Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/Re-Arm-Pins)
 - fly-CDY
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/fly-CDY-Wifi)
+  - [fly-CDY Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/fly-CDY-Pins)
 
 ## Boards - STM32
 
@@ -65,7 +73,7 @@
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-Pro-Wifi)
   - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-Pro-SBC)
   - [SKR Pro v1.1 and 1.2 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-Pro-Pins)
-- GTR
+- GTR + M5
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-GTR-Wifi)
   - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-GTR-SBC)
-  - [SKR GTR v1.0 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-GTR-Pins)
+  - [SKR GTR + M5 v1.0 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-GTR-Pins)

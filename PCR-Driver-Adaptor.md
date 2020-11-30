@@ -14,6 +14,7 @@ An equivalent board has also been released for the SBC adaptor board.
 A single 10-pin IDC cable is required between the wifi/adaptor board and the board connected to the BTT EXP-MOT V1.0.  
 
 ## SKR 1.3 Board.txt configuration
+The defining of the pins is not required on the latest unstable builds.  
 
 Please add the following lines to the board.txt.  
 ```
@@ -29,6 +30,7 @@ stepper.numSmartDrivers = 7
 ```
 
 ## SKR 1.4 Board.txt configuration
+The defining of the pins is not required on the latest unstable builds.  
 
 Please add the following lines to the board.txt.  
 ```
