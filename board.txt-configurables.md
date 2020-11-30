@@ -70,7 +70,7 @@ Current preprogrammed boards
 |biquskrpro_1.1|SKR Pro v1.1 and 1.2|
 |biqugtr_1.0|SKR GTR v1.0|
 |fly_cdy|fly-CDY|
-|skr_e3t|SKR E3 Turbo|
+|biquskr_e3t|SKR E3 Turbo|
 
 ## UART Useable Pins
 
