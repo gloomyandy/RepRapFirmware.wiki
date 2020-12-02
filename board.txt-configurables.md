@@ -78,7 +78,7 @@ There are 4 UARTS and each can use a selection of pins
 
 |UART Number|RX Pins|TX Pins|
 | :------------- |:-------------|:-------------|
-|UART0|0.2|0.3|
+|UART0|0.3|0.2|
 |UART1|0.16, 0.21|0.15, 2.0|
 |UART2|0.11, 2.9| 0.10, 2.8|
 |UART3|0.1, 0.26, 4.29|0.0, 0.25, 4.28|
