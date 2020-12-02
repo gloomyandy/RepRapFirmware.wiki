@@ -3,6 +3,9 @@
 This board is very unique in that it has been created as a reprapfirmware board first and foremost.  
 That means than unlike other LPC based board, an ESP8266 has been provided on board, no adapter required.  
 
+## Flashing the firmware
+Choose the correct corresponding firmware (firmware-wifi.bin) from [here](https://github.com/gloomyandy/RepRapFirmware/releases). Remember to rename it to firmware.bin. Put it in the root of the SD card.  
+
 ### Prepare the SD Card
 
 Follow the instructions on [Getting Started with RRF3](https://github.com/gloomyandy/RepRapFirmware/wiki/Getting-Started---RRF3)
