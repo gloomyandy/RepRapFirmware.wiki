@@ -18,7 +18,7 @@ Once downloaded, use a flashing application like Win32DiskImager or baleanaEtche
 When the image of your choice has been flashed, the Duet 3 can be connected to via the hostname "duet3". It comes preconfigured with mDNS enabled (via avahi), SSH activated and the standard credentials "pi" and "raspberry". To set up WiFi, you can edit "wpa_supplicant.conf" on the SD card (boot partition) but this must be done before booting the pi for the first time.
 
 ## Automated Method
-## Prepare the Raspberry Pi - Latest Unstable/Beta Builds - 3.2 Beta 4
+### Prepare the Raspberry Pi - Latest Unstable/Beta Builds - 3.2 Beta 4
 
 PCR has very kindly writted a script that can be used to update the LPC specific changes to DSF.  
 To do so, send the following:
@@ -31,7 +31,7 @@ sudo chmod 755 RRF_LPC_3_2_Beta_4.sh
 
 This does everything from the manual section below.  
 
-## Prepare the Raspberry Pi - Latest Unstable/Beta Builds - 3.2 Beta 3.2
+### Prepare the Raspberry Pi - Latest Unstable/Beta Builds - 3.2 Beta 3.2
 
 PCR has very kindly writted a script that can be used.  
 To do so, send the following:
@@ -44,7 +44,7 @@ sudo chmod 755 RRF_LPC_3_2_Beta_3_2.sh
 
 This does everything from the manual section below.
 
-## Prepare the Raspberry Pi - Latest Unstable/Beta Builds - 3.2 Beta 2
+### Prepare the Raspberry Pi - Latest Unstable/Beta Builds - 3.2 Beta 2
 
 PCR has very kindly writted a script that can be used.  
 To do so, send the following:
@@ -57,7 +57,7 @@ sudo chmod 755 RRF_LPC_3_2_Beta_2.sh
 
 This does everything from the manual section below.
 
-## Prepare the Raspberry Pi - Latest Unstable/Beta Builds - 3.2 Beta 1
+### Prepare the Raspberry Pi - Latest Unstable/Beta Builds - 3.2 Beta 1
 
 PCR has very kindly writted a script that can be used.  
 To do so, send the following:
