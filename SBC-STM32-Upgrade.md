@@ -58,8 +58,34 @@ This does everything from the manual section below.
 ### Updating the Raspberry Pi - Latest Unstable/Beta Builds
 
 SSH into your SBC and follow the instructions below
-
+If you've held the packages to prevent updating, run
+```
+sudo apt-mark unhold \
+    duetsoftwareframework \
+    duetcontrolserver \
+    duetruntime \
+    duetsd \
+    duetsoftwareframework \
+    duettools \
+    duetwebcontrol \
+    duetwebserver \
+    reprapfirmware
+```
+Then run
 ```
 sudo apt update
 sudo apt upgrade
+```
+If you want to rehold the packages, run
+```
+sudo apt-mark hold \
+    duetsoftwareframework \
+    duetcontrolserver \
+    duetruntime \
+    duetsd \
+    duetsoftwareframework \
+    duettools \
+    duetwebcontrol \
+    duetwebserver \
+    reprapfirmware
 ```
