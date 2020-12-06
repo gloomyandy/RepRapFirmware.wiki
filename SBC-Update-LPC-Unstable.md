@@ -42,6 +42,20 @@ sudo chmod 755 RRF_LPC_3_2_Beta_3.2.sh
 This does everything from the manual section below.  
 Finally, update the firmware on your LPC board.
 
+### LPC Specific DSF - Automated Method - 3.2 Beta 4
+
+PCR has very kindly writted a script that can be used to update the LPC specific changes to DSF.  
+To do so, send the following:
+
+```
+wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_4.sh
+sudo chmod 755 RRF_LPC_3_2_Beta_4.sh
+./RRF_LPC_3_2_Beta_4.sh
+```
+
+This does everything from the manual section below.  
+Finally, update the firmware on your LPC board.
+
 ### Manual Method - Latest Beta
 
 Switch to the unstable branch as follows.  
