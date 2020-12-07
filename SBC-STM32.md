@@ -20,7 +20,7 @@ When the image of your choice has been flashed, the Duet 3 can be connected to v
 ## Automated Method
 ### Prepare the Raspberry Pi - Latest Unstable/Beta Builds - 3.2 Beta 4
 
-PCR has very kindly writted a script that can be used to update the LPC specific changes to DSF.  
+PCR has very kindly writted a script that can be used.  
 To do so, send the following:
 
 ```
