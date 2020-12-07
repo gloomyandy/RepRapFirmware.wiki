@@ -4,13 +4,13 @@
 
 ### Updating the Raspberry Pi - Latest Unstable/Beta Builds - 3.2 Beta 4
 
-PCR has very kindly writted a script that can be used to update the LPC specific changes to DSF.  
+PCR has very kindly writted a script that can be used.  
 To do so, send the following:
 
 ```
 wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_STM_3_2_Beta_4.sh
-sudo chmod 755 RRF_LPC_3_2_Beta_4.sh
-./RRF_LPC_3_2_Beta_4.sh
+sudo chmod 755 RRF_STM_3_2_Beta_4.sh
+./RRF_STM_3_2_Beta_4.sh
 ```
 
 This does everything from the manual section below.  
@@ -22,8 +22,8 @@ To do so, send the following:
 
 ```
 wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_STM_3_2_Beta_3_2.sh
-sudo chmod 755 RRF_LPC_3_2_Beta_3_2.sh
-./RRF_LPC_3_2_Beta_3_2.sh
+sudo chmod 755 RRF_STM_3_2_Beta_3_2.sh
+./RRF_STM_3_2_Beta_3_2.sh
 ```
 
 This does everything from the manual section below.
@@ -35,8 +35,8 @@ To do so, send the following:
 
 ```
 wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_STM_3_2_Beta_2.sh
-sudo chmod 755 RRF_LPC_3_2_Beta_2.sh
-./RRF_LPC_3_2_Beta_2.sh
+sudo chmod 755 RRF_STM_3_2_Beta_2.sh
+./RRF_STM_3_2_Beta_2.sh
 ```
 
 This does everything from the manual section below.
@@ -48,8 +48,8 @@ To do so, send the following:
 
 ```
 wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_STM_3_2_Beta_1.sh
-sudo chmod 755 RRF_LPC_3_2_Beta_1.sh
-./RRF_LPC_3_2_Beta_1.sh
+sudo chmod 755 RRF_STM_3_2_Beta_1.sh
+./RRF_STM_3_2_Beta_1.sh
 ```
 
 This does everything from the manual section below.
