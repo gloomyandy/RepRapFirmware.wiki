@@ -37,6 +37,7 @@ The table below shows the pins required on the ESP8266 and what they are connect
 | LPC_DATA_Ready/GPIO4   | PG4          | None            |
 | VIN(5v)   | 5v on EXP1          | None             |
 | GND   | GND on EXP1          | 2200R to RST             |
+
 *The cables used need to be very very short. Even 10cm ones don't work so they must be shorter than that*
 
 ### Prepare the SD Card
