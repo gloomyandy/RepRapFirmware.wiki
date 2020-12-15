@@ -21,9 +21,9 @@ PCR has very kindly writted a script that can be used.
 To do so, send the following:
 
 ```
-wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_STM_3_2_Beta_3_2.sh
+wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_STM_3_2_Beta_3.2.sh
 sudo chmod 755 RRF_STM_3_2_Beta_3_2.sh
-./RRF_STM_3_2_Beta_3_2.sh
+./RRF_STM_3_2_Beta_3.2.sh
 ```
 
 This does everything from the manual section below.
