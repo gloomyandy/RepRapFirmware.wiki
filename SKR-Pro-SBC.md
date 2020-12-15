@@ -28,7 +28,7 @@ The table below shows the pins required on the SBC and what they are connected t
 | 19/BCM10/SPI0 Mosi   | PB15          | 100R             |
 | 24/BCM8/SPIO CE0   | PB12          | 100R             |
 | 22/BCM25  | PF12          | 100R             |
-| 6/GND   | GND on EXP1          | None             |
+| 6/GND   | GND on EXP2          | None             |
 
 If you would prefer a PCB connected to the board, user PCR has created a wifi board for the SKR Pro v1.1 and 1.2. It can be purchased on tindie [here](https://www.tindie.com/products/20255/) 
 
