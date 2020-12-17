@@ -14,6 +14,7 @@
 - [Sensorless Homing and Stall Detection](https://github.com/gloomyandy/RepRapFirmware/wiki/Sensorless-Homing)
 - [User Created Guides](https://github.com/gloomyandy/RepRapFirmware/wiki/UserGuides)
 - [User Created Configs](https://github.com/gloomyandy/RepRapFirmware/wiki/UserConfigs)
+- [User Created Videos](https://github.com/gloomyandy/RepRapFirmware/wiki/UserVideos)
 - [Connecting a BLTouch](https://github.com/gloomyandy/RepRapFirmware/wiki/bltouch)
 - [Connecting a BTT MOT-EXP V1.0](https://github.com/gloomyandy/RepRapFirmware/wiki/PCR-Driver-Adaptor)
 - [Connecting a PanelDue, TFT or Flymaker Screen](https://github.com/gloomyandy/RepRapFirmware/wiki/PanelDue)
