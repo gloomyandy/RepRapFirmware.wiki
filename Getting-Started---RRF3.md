@@ -31,7 +31,7 @@ These should be added to the /sys folder on the SD Card or uploaded via DWC to t
 
 ## Board.txt file
 This needs to be added to the /sys folder on the SD Card for the wifi, ethernet and SBC version.  
-This can be generated using the LPC [LPC Configurator](https://jaysuk.github.io/LPCConfigurator).  
+This can be generated using the [LPC Configurator](https://jaysuk.github.io/LPCConfigurator).  
 
 ## Updating
 When updating to new versions of the firmware, please read the following files:  
