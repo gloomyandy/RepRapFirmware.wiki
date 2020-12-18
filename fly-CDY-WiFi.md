@@ -3,8 +3,17 @@
 This board is very unique in that it has been created as a reprapfirmware board first and foremost.  
 That means than unlike other LPC based board, an ESP8266 has been provided on board, no adapter required.  
 
-## Flashing the firmware
+## Board Preparation
+
+Certain jumpers are required to be fitted to the board before the onboard wifi module can be used.  
+Make sure your jumper arrangement matches the following image.  
+![image](https://i.ibb.co/pzcz5LR/fly-cdy-jumpers.png)
+
+## Flashing the board firmware
 Choose the correct corresponding firmware (firmware-wifi.bin) from [here](https://github.com/gloomyandy/RepRapFirmware/releases). Remember to rename it to firmware.bin. Put it in the root of the SD card.  
+
+## WiFi firmware preparation
+Choose the correct corresponding firmware (DuetWiFiServer-lpc.bin) from [here](https://github.com/gloomyandy/DuetWiFiSocketServer/releases). Remember to rename it to DuetWiFiServer.bin. Put it in the sys folder on the SD card.  
 
 ### Prepare the SD Card
 
@@ -31,10 +40,19 @@ stepper.numSmartDrivers = X
 ```
 Where X is the number of drivers fitted. The drivers must be continuous and start at unit 0. So, for the SKR board, if you have say 3 TMC2208s and 1 other driver, the 2208s must be in slots 0, 1, 2 and the remainiong driver in slot 3 or 4. You can use RRF to assign any of those slots to an axis/extruder.
 
+### Config.g adjustments
+
+The fly-CDY board is delivered without any firmware on the wifi chip so as part of that process we need to set it up.  
+Open the config.g file that has been placed in the sys folder of the SD card and comment out any M552 commands that are there using ; e.g. ;M552 S1.  
+
 ### Final Setup
 
 Once connected, power up the board using 12-24v and connect to the USB port on the board. Using a program such as [termite](https://www.compuphase.com/software_termite.htm), connect to the board. Then type in the following
 
+```
+M997 S1
+```
+Wait for the uploading of the wifi firmware to finish. Then send the following
 ```
 M552 S0
 M587 S"your SSID" P"your password"
