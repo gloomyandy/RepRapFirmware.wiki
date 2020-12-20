@@ -2,6 +2,7 @@
 
 BTT have released the BTT EXP-MOT V1.0 which allows 3 extra drivers to be added to their SKR range of boards.  
 RRF requires use of some of the pins on EXP1 and EXP2 to allow DWC to be used either through wifi or an SBC.  
+Useage of this addon board is only supported from 3.2 beta 1 onwards.
 PCR's wifi adaptor boards (since 01/09/2020) have been shipped with a port to allow the BTT EXP-MOT V1.0 to used (with the addition ah an extra board) to add an additional 2 drivers in UART mode.  
 ![alt text](https://i.ibb.co/5hb2NHR/IMG-20200824-145438.jpg)  
 Older PCR wifi adaptor boards require an extra board in between.  
@@ -14,7 +15,7 @@ An equivalent board has also been released for the SBC adaptor board.
 A single 10-pin IDC cable is required between the wifi/adaptor board and the board connected to the BTT EXP-MOT V1.0.  
 
 ## SKR 1.3 Board.txt configuration
-The defining of the pins is not required on the latest unstable builds.  
+The defining of the pins is not required on the latest unstable builds (after 3.2 beta 2).  
 
 Please add the following lines to the board.txt.  
 ```
@@ -30,7 +31,7 @@ stepper.numSmartDrivers = 7
 ```
 
 ## SKR 1.4 Board.txt configuration
-The defining of the pins is not required on the latest unstable builds.  
+The defining of the pins is not required on the latest unstable builds (after 3.2 beta 2).  
 
 Please add the following lines to the board.txt.  
 ```
