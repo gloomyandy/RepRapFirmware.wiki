@@ -59,9 +59,13 @@ Current preprogrammed boards
 |azteegx5mini1.1|Azteeg X5 Mini v1.1|
 |azteegx5mini2|Azteeg X5 Mini v2|
 |azteegx5mini3|Azteeg X5 Mini v3|
+|biqugtr_1.0|SKR GTR v1.0|
 |biquskr_1.1|SKR v1.1|
 |biquskr_1.3|SKR v1.3|
 |biquskr_1.4|SKR v1.4|
+|biquskr_e3t|SKR E3 Turbo|
+|biquskrpro_1.1|SKR Pro v1.1 and 1.2|
+|fly_cdy|fly-CDY|
 |generic|maps all pins as available by pin number. Not recommended for normal use|
 |mbed|For the mbed developer board|
 |mkssbase_1.3|MKS Sbase v1.3|
@@ -69,10 +73,6 @@ Current preprogrammed boards
 |mkssgenl_2.0|MKS SGen L v2.0|
 |rearm|ReArm|
 |smoothieboard|Smoothieboard|
-|biquskrpro_1.1|SKR Pro v1.1 and 1.2|
-|biqugtr_1.0|SKR GTR v1.0|
-|fly_cdy|fly-CDY|
-|biquskr_e3t|SKR E3 Turbo|
 
 ## UART Useable Pins
 
