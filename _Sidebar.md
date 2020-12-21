@@ -47,6 +47,7 @@
   - [SKR v1.4 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.4-Pins)
 - SKR E3 Turbo
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-E3T-Wifi)
+  - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-E3T-SBC)
   - [SKR E3 Turbo Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-E3T-Pins)
 - MKS Sbase v1.3
   - [Connecting via Ethernet](https://github.com/gloomyandy/RepRapFirmware/wiki/MKS-Sbase-Ethernet)
