@@ -1,5 +1,7 @@
 # SKR GTR + M5 V1.0 Pin names
 
+**The GTR sensorless homing jumpers don't do anything so if you don't want to use sensorless homing and use normal endstops, you will have to remove the diag pin from your drivers - [Evidence](https://github.com/bigtreetech/BIGTREETECH-GTR-V1.0/issues/12)**
+
 ## SKR GTR v1.0 Pinout Diagram
 
 ![image](https://i.ibb.co/2dC9nsQ/GTR-1-0.png)
