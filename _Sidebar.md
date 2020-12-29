@@ -68,6 +68,10 @@
 - fly-CDY
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/fly-CDY-Wifi)
   - [fly-CDY Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/fly-CDY-Pins)
+- fly-407ZG
+  - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/Fly-407ZG-Wifi)
+  - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/Fly-407ZG-SBC)
+  - [fly-407ZG Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/Fly-407ZG-Pins)
 
 ## Boards - STM32
 

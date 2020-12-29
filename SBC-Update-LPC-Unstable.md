@@ -1,28 +1,28 @@
 ## Updating a working SBC - LPC Specific - Unstable/Beta Builds
 
-### LPC Specific DSF - Automated Method - 3.2 Beta 1
+### LPC Specific DSF - Automated Method - 3.2 RC 2
 
 PCR has very kindly writted a script that can be used to update the LPC specific changes to DSF.  
 To do so, send the following:
 
 ```
-wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_1.sh
-sudo chmod 755 RRF_LPC_3_2_Beta_1.sh
-./RRF_LPC_3_2_Beta_1.sh
+wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_LPC_3_2_RC_2.sh
+sudo chmod 755 RRF_LPC_3_2_RC_2.sh
+./RRF_LPC_3_2_RC_2.sh
 ```
 
-This does everything from the manual section below.  
+This does everything from the manual section below.    
 Finally, update the firmware on your LPC board.
 
-### LPC Specific DSF - Automated Method - 3.2 Beta 2
+### LPC Specific DSF - Automated Method - 3.2 Beta 4
 
 PCR has very kindly writted a script that can be used to update the LPC specific changes to DSF.  
 To do so, send the following:
 
 ```
-wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_2.sh
-sudo chmod 755 RRF_LPC_3_2_Beta_2.sh
-./RRF_LPC_3_2_Beta_2.sh
+wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_4.sh
+sudo chmod 755 RRF_LPC_3_2_Beta_4.sh
+./RRF_LPC_3_2_Beta_4.sh
 ```
 
 This does everything from the manual section below.  
@@ -42,15 +42,29 @@ sudo chmod 755 RRF_LPC_3_2_Beta_3.2.sh
 This does everything from the manual section below.  
 Finally, update the firmware on your LPC board.
 
-### LPC Specific DSF - Automated Method - 3.2 Beta 4
+### LPC Specific DSF - Automated Method - 3.2 Beta 2
 
 PCR has very kindly writted a script that can be used to update the LPC specific changes to DSF.  
 To do so, send the following:
 
 ```
-wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_4.sh
-sudo chmod 755 RRF_LPC_3_2_Beta_4.sh
-./RRF_LPC_3_2_Beta_4.sh
+wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_2.sh
+sudo chmod 755 RRF_LPC_3_2_Beta_2.sh
+./RRF_LPC_3_2_Beta_2.sh
+```
+
+This does everything from the manual section below.  
+Finally, update the firmware on your LPC board.
+
+### LPC Specific DSF - Automated Method - 3.2 Beta 1
+
+PCR has very kindly writted a script that can be used to update the LPC specific changes to DSF.  
+To do so, send the following:
+
+```
+wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_LPC_3_2_Beta_1.sh
+sudo chmod 755 RRF_LPC_3_2_Beta_1.sh
+./RRF_LPC_3_2_Beta_1.sh
 ```
 
 This does everything from the manual section below.  
@@ -80,6 +94,8 @@ sudo nano /opt/dsf/conf/config.json
 ```
 Change "SpiBufferSize": from 8192 to 3072.  
 Change "SpiTransferMode": from 0 to 3.
+change "MaxMessageLength" from 4096 to 2560.  
+Change "MaxCodeBufferSize" from 256 to 200.  
 
 Press ctrl+x and then type "y" then enter.
 

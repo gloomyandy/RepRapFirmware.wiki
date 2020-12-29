@@ -2,13 +2,26 @@
 
 ## Automated Method
 
+### Prepare the Raspberry Pi - Latest Unstable/Beta Builds - 3.2 RC 2
+
+PCR has very kindly writted a script that can be used.  
+To do so, send the following:
+
+```
+wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_STM_3_2_RC_2.sh
+sudo chmod 755 RRF_STM_3_2_RC_2.sh
+./RRF_STM_3_2_RC_2.sh
+```
+
+This does everything from the manual section below. 
+
 ### Updating the Raspberry Pi - Latest Unstable/Beta Builds - 3.2 Beta 4
 
 PCR has very kindly writted a script that can be used.  
 To do so, send the following:
 
 ```
-wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_STM_3_2_Beta_4.sh
+wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_STM_3_2_Beta_4.sh
 sudo chmod 755 RRF_STM_3_2_Beta_4.sh
 ./RRF_STM_3_2_Beta_4.sh
 ```
@@ -21,7 +34,7 @@ PCR has very kindly writted a script that can be used.
 To do so, send the following:
 
 ```
-wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_STM_3_2_Beta_3.2.sh
+wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_STM_3_2_Beta_3.2.sh
 sudo chmod 755 RRF_STM_3_2_Beta_3.2.sh
 ./RRF_STM_3_2_Beta_3.2.sh
 ```
@@ -34,7 +47,7 @@ PCR has very kindly writted a script that can be used.
 To do so, send the following:
 
 ```
-wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_STM_3_2_Beta_2.sh
+wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_STM_3_2_Beta_2.sh
 sudo chmod 755 RRF_STM_3_2_Beta_2.sh
 ./RRF_STM_3_2_Beta_2.sh
 ```
@@ -47,7 +60,7 @@ PCR has very kindly writted a script that can be used.
 To do so, send the following:
 
 ```
-wget https://raw.githubusercontent.com/jaysuk/LPC-DSF-Install_Script/master/RRF_STM_3_2_Beta_1.sh
+wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_STM_3_2_Beta_1.sh
 sudo chmod 755 RRF_STM_3_2_Beta_1.sh
 ./RRF_STM_3_2_Beta_1.sh
 ```
