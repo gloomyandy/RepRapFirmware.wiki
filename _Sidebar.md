@@ -68,10 +68,6 @@
 - fly-CDY
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/fly-CDY-Wifi)
   - [fly-CDY Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/fly-CDY-Pins)
-- fly-407ZG
-  - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/Fly-407ZG-Wifi)
-  - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/Fly-407ZG-SBC)
-  - [fly-407ZG Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/Fly-407ZG-Pins)
 
 ## Boards - STM32
 
@@ -83,3 +79,10 @@
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-GTR-Wifi)
   - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-GTR-SBC)
   - [SKR GTR + M5 v1.0 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-GTR-Pins)
+- fly-407ZG
+  - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/Fly-407ZG-Wifi)
+  - [Connecting via SBC](https://github.com/gloomyandy/RepRapFirmware/wiki/Fly-407ZG-SBC)
+  - [fly-407ZG Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/Fly-407ZG-Pins)
+- fly-E3
+  - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/fly-E3-Wifi)
+  - [fly-E3 Pin Names](https://github.com/gloomyandy/RepRapFirmware/wiki/fly-E3-Pins)

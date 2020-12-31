@@ -26,6 +26,8 @@ If your board is not on the list, use the generic profile and the pin number for
 ## STM32 Boards with native support
 There are a number of boards which have configurations pre-configured. They are
 
+* Fly-407ZG
+* Fly-E3
 * SKR Pro v1.1
 * SKR Pro v1.2
 * BTT GTR v1.0
