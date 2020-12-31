@@ -19,5 +19,5 @@ The rest of the wiring is as per the documentation.
 Using the SKR 1.4 as an example, change the config.g accordingly.  
 ```
 M558 P8 H2 F1000 T12000 R0.2 S0.02 A5 C"servo0"
-G31 X0 Y0 Z0.1
+G31 X0 Y0 Z-0.1
 ```
