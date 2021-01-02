@@ -42,7 +42,7 @@ The table below shows the pins required on the ESP8266 and what they are connect
 
 *The cables used need to be very very short. Even 10cm ones don't work so they must be shorter than that*
 
-If you wuld rather use a pre-made wifi board, then the one produced by [flymaker](https://www.aliexpress.com/item/1005001370540066.html?spm=2114.12010612.8148356.21.10de78beainjQN) is recommended.  
+If you would rather use a pre-made wifi board, then the one produced by [flymaker](https://www.aliexpress.com/item/1005001370540066.html?spm=2114.12010612.8148356.21.10de78beainjQN) is recommended.  
 
 ### Prepare the SD Card
 
