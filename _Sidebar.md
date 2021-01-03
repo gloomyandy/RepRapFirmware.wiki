@@ -20,6 +20,7 @@
 - [Connecting a PanelDue, TFT or Flymaker Screen](https://github.com/gloomyandy/RepRapFirmware/wiki/PanelDue)
 - [Connecting a Smart Effector](https://github.com/gloomyandy/RepRapFirmware/wiki/Smart-Effector)
 - [Firmware Build Instructions](https://github.com/gloomyandy/RepRapFirmware/wiki/build-instructions)
+- [Configuring Putty](https://github.com/gloomyandy/RepRapFirmware/wiki/Putty)
 
 ## LPC Specific Information
 
