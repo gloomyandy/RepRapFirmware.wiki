@@ -12,11 +12,14 @@ From there, you need to change the following items.
 Tick the box for:  
 - Implicit CR in every LF  
 - Implicit LF in every CR  
+
 Select the radio button:  
 - Force on  
+
 for both  
 - Local echo  
 - Local line editing  
+
 As shown below.  
 ![Putty2](https://i.ibb.co/hyHvvtp/putty2.png)  
 Now click on Session on the left menu.  
