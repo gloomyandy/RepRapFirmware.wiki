@@ -23,7 +23,7 @@ for both
 As shown below.  
 ![Putty2](https://i.ibb.co/hyHvvtp/putty2.png)  
 Now click on Session on the left menu.  
-![Putty3](https://i.ibb.co/FXGmP1T/putty4.png) 
+![Putty3](https://i.ibb.co/FXGmP1T/putty4.png)  
 Finally, save the settings so they don't need changing next time you open up putty.  
 Click on default settings and then click the save button.  
 ![Putty4](https://i.ibb.co/P4v9rQr/putty3.png) 
