@@ -1,4 +1,4 @@
-# fly-CDY
+# fly-E3
 
 This board is very unique in that it has been created as a reprapfirmware board first and foremost.  
 That means than unlike other LPC based board, an ESP8266 has been provided on board, no adapter required.  
