@@ -56,7 +56,7 @@ Then edit the config.json
 sudo nano /opt/dsf/conf/config.json
 ```
 Now change the following lines.
-  - SpiBufferSize from 8192 to 4096
+  - SpiBufferSize from 8192 to 3072
   - SpiTransferMode from 0 to 3
   - MaxCodeBufferSize from 356 to 200
   - MaxMessageLength from 4096 to 2560  
