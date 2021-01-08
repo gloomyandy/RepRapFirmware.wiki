@@ -5,7 +5,7 @@ Also, the SKR Pro and SKR GTR boards are supported
 
 A full list of supported boards and drivers can be found [here](https://github.com/gloomyandy/RepRapFirmware/wiki/Supported)
 
-**RRF 3.1.1 is currently classed as stable. RRF 3.2 is currently in beta and is classed as unstable**
+**RRF 3.2 is currently classed as stable**
 
 ## Configuration
 Each board can be configured in the config.g file using either the pin number (e.g. P1.27), the name printed on the PCB or the standardised name shown on the page for the board.

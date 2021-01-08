@@ -60,6 +60,7 @@ M997 S1
 ```
 Wait for the uploading of the wifi firmware to finish. Then send the following
 ```
+M552 S-1
 M552 S0
 M587 S"your SSID" P"your password"
 M552 S1

@@ -1,65 +1,49 @@
 ## Updating a working SBC - LPC Specific
 
-### Automated Method
+### LPC Specific DSF - Automated Method
 
-LPC User PCR has very kindly writted a script that can be used to update the LPC specific changes to DSF.  
+LPC User PCR has very kindly writted a script that can be used to install the LPC specific changes to DSF.  
 To do so, send the following:
 
 ```
-wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/LPC_DSF_update.sh
-sudo chmod 755 LPC_DSF_update.sh
-./LPC_DSF_update.sh
+wget https://raw.githubusercontent.com/P-C-R/LPC-DSF-Install_Script/master/RRF_LPC_3_2.sh
+sudo chmod 755 RRF_LPC_3_2.sh
+./RRF_LPC_3_2.sh
 ```
 
 This does everything from the manual section below.  
-Finally, update the firmware on your LPC board.
+Thats the SBC prepared and ready.
 
-### Manual Method
+### LPC Specific DSF - Manual Method
 
-SSH into your raspberry pi (or other SBC)
-
-Run 
+As soon as your Raspberry Pi has established an internet connection, it is recommended to install the latest updates. To do so, connect via SSH (e.g. via PuTTY) to your Raspberry Pi or open a terminal and run
 
 ```
 sudo apt update
 sudo apt upgrade
 ```
 
-This updates to the latest DSF.
-Then
+This will install the latest software components and the latest RepRapFirmware version on your Duet 3.
 
-```
-cd ~
-rm -rf DuetSoftwareFramework/
-```
-This removes the previously cloned version of the modified framework.
+#### Prepare the LPC version of DSF 
 
-Git Clone the LPC version of DSF
-
-```
-git clone https://github.com/gloomyandy/DuetSoftwareFramework.git
-```
-
-Then stop the DSC service
-
+Stop the duetcontrolserver and duetwebserver.  
 ```
 sudo systemctl stop duetcontrolserver
 sudo systemctl stop duetwebserver
 ```
-
-Then run
-
+Then edit the config.json  
 ```
-cd DuetSoftwareFramework/src/DuetControlServer
-dotnet publish -r linux-arm -c Debug -o /opt/dsf/bin DuetControlServer.csproj
+sudo nano /opt/dsf/conf/config.json
 ```
-
-Now you have installed the LPC version of Duet Software Framework. 
-Then we restart the service.
-
+Now change the following lines.
+  - SpiBufferSize from 8192 to 4096
+  - SpiTransferMode from 0 to 3
+  - MaxCodeBufferSize from 356 to 200
+  - MaxMessageLength from 4096 to 2560  
+  
+Now restart duetcontrolserver and duetwebserver   
 ```
 sudo systemctl start duetcontrolserver
 sudo systemctl start duetwebserver
 ```
-
-Finally, update the firmware on your LPC board

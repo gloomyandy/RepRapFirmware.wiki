@@ -26,16 +26,14 @@
 
 - [Preparing and updating an ESP8266 - LPC Boards](https://github.com/gloomyandy/RepRapFirmware/wiki/ESP8266-LPC)
 - [Preparing an SBC - LPC Boards - Stable builds](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-LPC-Stable)
-- [Preparing an SBC - LPC Boards - Unstable/Beta Builds](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-LPC-Unstable)
 - [Updating an SBC - LPC Boards - Stable builds](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-Update-LPC-Stable)
-- [Updating an SBC - LPC Boards - Unstable/Beta Builds](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-Update-LPC-Unstable)
 
 ## STM Specific Information
 - [Preparing an ESP8266 - STM32 Boards](https://github.com/gloomyandy/RepRapFirmware/wiki/ESP8266-STM32)
 - [Preparing an SBC - STM32 Boards](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-STM32)
 - [Updating an SBC - STM32 Boards](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-STM32-Upgrade)
 
-## Boards - LPC
+## Boards - LPCm
 
 - SKR v1.1
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.1-Wifi)
