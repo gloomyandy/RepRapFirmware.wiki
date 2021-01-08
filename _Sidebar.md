@@ -30,8 +30,8 @@
 
 ## STM Specific Information
 - [Preparing an ESP8266 - STM32 Boards](https://github.com/gloomyandy/RepRapFirmware/wiki/ESP8266-STM32)
-- [Preparing an SBC - STM32 Boards](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-STM32)
-- [Updating an SBC - STM32 Boards](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-STM32-Upgrade)
+- [Preparing an SBC - STM32 Boards - Stable Builds](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-STM32-Stable)
+- [Updating an SBC - STM32 Boards - Stable Builds](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-STM32-Upgrade-Stable)
 
 ## Boards - LPCm
 

@@ -1,4 +1,4 @@
-# Updating an SBC - STM32 Specific
+# Updating an SBC - STM32 Specific - Stable Builds
 
 ## Automated Method
 

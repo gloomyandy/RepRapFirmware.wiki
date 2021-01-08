@@ -1,4 +1,4 @@
-# Preparing an SBC - STM32 Specific
+# Preparing an SBC - STM32 Specific - Stable Builds
 
 A Raspberry Pi 3/3+/4 is recommended (Raspberry Pi Zero and lower than a 3 (i.e. the original and 2b) are not supported)
 
