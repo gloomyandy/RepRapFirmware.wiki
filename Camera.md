@@ -1,6 +1,6 @@
 # Setting up a camera
 
-## Using mjpg streamer
+## Using mjpg streamer - USB Camera only
 
 Follow [these instructions](https://snapcraft.io/install/mjpg-streamer/raspbian) to get mjpg streamer installed on a raspberry pi. If using RRF in SBC mode, then that SBC can be used. If setting up with RRF in wifi mode, a pi zero is powerful enough.  
 
