@@ -15,6 +15,14 @@ sudo chmod 755 RRF_STM_3_2.sh
 
 This does everything from the manual section below. 
 
+If the updates fail with an error exit status 1, run the following and then rerun the script.  
+```
+sudo mv /var/lib/dpkg/info/duet* /tmp/
+sudo mv /var/lib/dpkg/info/reprapfirmware.* /tmp/
+sudo apt-get update
+sudo dpkg --configure -a
+```
+
 ## Manual Method
 ### Updating the Raspberry Pi - Latest Unstable/Beta Builds
 
