@@ -21,6 +21,7 @@
 - [Connecting a Smart Effector](https://github.com/gloomyandy/RepRapFirmware/wiki/Smart-Effector)
 - [Firmware Build Instructions](https://github.com/gloomyandy/RepRapFirmware/wiki/build-instructions)
 - [Configuring Putty](https://github.com/gloomyandy/RepRapFirmware/wiki/Putty)
+- [Adding a camera](https://github.com/gloomyandy/RepRapFirmware/wiki/Camera)
 
 ## LPC Specific Information
 
