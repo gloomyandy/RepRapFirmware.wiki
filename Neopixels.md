@@ -2,7 +2,7 @@
 
 The maximum number of supported neopixels is 60.  
 Only RGB versions are supported, so no RGBW neopixels. 
-An external power supply should be used when more than 10 are being used.  
+An external power supply should be used when more than 8 are being used.  
 
 For configuring them, use this [documentation](https://duet3d.dozuki.com/Wiki/Gcode#Section_M150_Set_LED_colours) for reference. 
 

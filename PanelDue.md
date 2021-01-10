@@ -27,29 +27,16 @@ serial.aux.rxTxPins = {PD_9, PD_8}
 
 # Connecting a TFT24, TFT28, TFT32 or TFT35
 
-There are two options about how to connect a TFT display.
+User thro42's version of the [TFT firmware](https://github.com/Thro42/BTT-SOVOL-TouchScreenFirmware-Duet) is currently the most feature complete available. It is based off the work of [jimmymaddness](https://github.com/JimmymaDdness/Mks-TouchScreenFirmware-Duet), which is turn based off the work of [bcmob](https://github.com/bcmob/BIGTREETECH-TouchScreenFirmware).  
 
-## Option 1
-
-Use the original firmware on the screen.  
-In the config file for the screen, change the baudrate to 57600.  
-In the config.g file for RRF, add the following.  
-```
-M575 P1 S3 B57600
-```
-
-## Option 2
-
-User jimmymaddness has modified the firmware (originaly modified by bcmob [here](https://github.com/bcmob/BIGTREETECH-TouchScreenFirmware)) on the above screens to allow them to work with the RRF3. The firmware files can be found [here](https://github.com/JimmymaDdness/Mks-TouchScreenFirmware-Duet)  
-User thro42 has forked jimmymaddness's fork to also allow access to the macros. It is available [here](https://github.com/Thro42/BTT-SOVOL-TouchScreenFirmware-Duet).  
-
-This would work with both the LPC version and original Duets (to be confirmed).
+This would work with both the LPC version and original Duets.
 
 Connection to the board is the same as above and would use either the AUX1 port or TFT port on the screen depending on model.
 
 The following code must now be added to get them to function.
 ```
-M575 P1 S3 B57600
+M575 P1 S1 B57600
+M555 P2
 ```
 
 # Board.txt Configuration
