@@ -12,7 +12,7 @@ DAEMON="true"
 Now you can access the webcam on the same IP address as DWC using http://myduetsipaddress:8080/?action=stream. 
 You can also add this to the general setting tab in the DUET, and have the webcam feed page showing under "Current Job". 
 
-## DSF Plugin
+## DSF Plugin - Pi Cam only
 
 There us a DSF plugin for using a camera.  
 Information and instructions can be found [here](https://github.com/TLAS11/DWC-PiWebcam)
