@@ -18,8 +18,8 @@ As always the Duet help pages provide a lot of information that may also be of [
 
 To use the new TMC2209 features requires an addition to the board.txt file (to specify the pins used for the DIAG signals from the drivers) and obviously requires that the DIAG pins are routed to those pins (either directly by the board or via jumper wires).  
 
-`stepper.TmcDiagPins = {(pin 0), (pin 1), ...}`
-where (pin 0) is the DIAG pin for drive 0. By default no pins are defined and if you do not want to use stall detection for a drive set the pin to NoPin.  
+`stepper.TmcDiagPins = {pin 0, pin 1, ...}`
+where "pin 0" is the DIAG pin for drive 0. By default no pins are defined and if you do not want to use stall detection for a drive set the pin to NoPin.  
 
 The correct pins in the correct order have been included in the board.txt section on each of the supported boards wiki pages for both wifi and SBC configurations.  
 
