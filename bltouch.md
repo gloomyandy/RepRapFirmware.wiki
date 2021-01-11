@@ -11,7 +11,7 @@ Connect the BLTouch as in the image above.
 
 Your config.g should be modified as below.
 ```
-M558 P9 H6 F120 T8000 X0 Y0 Z1 C"^zstop"       ; disable Z probe but set dive height, probe speed and travel speed
+M558 P9 H6 F120 T8000 C"^zstop"       ; disable Z probe but set dive height, probe speed and travel speed
 M950 S0 C"servo0"                              ; Setup servo 0 as servo port on SKR
 ```
 
@@ -24,7 +24,7 @@ Connect the BLTouch as in the image above.
 
 Your config.g should be modified as below.
 ```
-M558 P9 H6 F120 T8000 X0 Y0 Z1 C"^probe"       ; disable Z probe but set dive height, probe speed and travel speed
+M558 P9 H6 F120 T8000 C"^probe"       ; disable Z probe but set dive height, probe speed and travel speed
 M950 S0 C"servo0"                              ; Setup servo 0 as servo port on SKR
 ```
 
@@ -37,7 +37,7 @@ Connect the BLTouch as in the image above.
 
 Your config.g should be modified as below.
 ```
-M558 P9 H6 F120 T8000 X0 Y0 Z1 C"^zstop"       ; disable Z probe but set dive height, probe speed and travel speed
+M558 P9 H6 F120 T8000 C"^zstop"       ; disable Z probe but set dive height, probe speed and travel speed
 M950 S0 C"servo0"                              ; Setup servo 0 as servo port on SKR
 ```
 
