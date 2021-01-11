@@ -18,6 +18,7 @@ sudo mv /var/lib/dpkg/info/duet* /tmp/
 sudo mv /var/lib/dpkg/info/reprapfirmware.* /tmp/
 sudo apt-get update
 sudo dpkg --configure -a
+sudo apt-get install --reinstall duetcontrolserver
 ```
 
 ### LPC Specific DSF - Manual Method
