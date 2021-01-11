@@ -35,7 +35,7 @@
 - [Preparing an SBC - STM32 Boards - Stable Builds](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-STM32-Stable)
 - [Updating an SBC - STM32 Boards - Stable Builds](https://github.com/gloomyandy/RepRapFirmware/wiki/SBC-STM32-Upgrade-Stable)
 
-## Boards - LPCm
+## Boards - LPC
 
 - SKR v1.1
   - [Connecting via Wifi](https://github.com/gloomyandy/RepRapFirmware/wiki/SKR-1.1-Wifi)
