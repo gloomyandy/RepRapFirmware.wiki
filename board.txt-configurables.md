@@ -27,7 +27,7 @@ Anything entered in the board.txt file takes precidence over what is set in the 
 |lcd.lcdDCPin|lcd.lcdDCPin = 2.11|Sets the data control pin (A0)|
 |lcd.panelButtonPin|lcd.panelButtonPin = 2.11|For use when a connected display has an extra button|
 |lcd.spiChannel|lcd.spiChannel = 255|LPC has three SPI interfaces (two channels 0 and 1 are hardware based - SSP0 and SSP1 channel 2 is software), this selects which SPI channel is used to communicate with the LCD. Can be set to 255 to indicate no channel to be used|
-|led.neopixelPin|led.neopixelPin = {1.24}|This sets the output pin for neopixel control|
+|led.neopixelPin|led.neopixelPin = 1.24|This sets the output pin for neopixel control|
 |leds.diagnostic|leds.diagnostic = 1.18|This would set the correct pin for controlling a diagnostic pin|
 |lpc.board|lpc.board = biquskr_1.4|This sets the correct board pin mapping to load. See table below for current list|
 |sbc.csPin|sbc.csPin = 0.16|Allow use of non standard CS pin|
