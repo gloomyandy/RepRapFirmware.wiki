@@ -18,7 +18,7 @@ Anything entered in the board.txt file takes precidence over what is set in the 
 |atx.powerPinInverted|atx.powerPinInverted = 0|Some ATX power supplies are active low for off and some are active high. This allows that to be set. Use either 0 or 1|
 |heat.spiTempSensorChannel|heat.spiTempSensorChannel = 255| LPC has three SPI interfaces (two channels 0 and 1 are hardware based - SSP0 and SSP1 channel 2 is software), this selects which SPI channel is used to communicate with the temperature sensor board. Can be set to 255 to indicate no channel to be used|
 |heat.spiTempSensorCSPins|heat.spiTempSensorCSPins = {1.21, NoPin}|Sets the SPI temperature sensor chip select pin. LPC accepts a maximum of 2 sensors. Either 0, 1 or 2. Can be set to 255 to indicate no channel to be used|
-|heat.tempSensePins|heat.tempSensePins = {0.25,0.23}|Sets the temperature sensor pins starting with the bed. Accepts a maximum of 3 entries|
+|heat.tempSensePins|heat.tempSensePins = {0.25,0.23}|Sets the temperature sensor pins starting with the bed. Accepts a maximum of 4 entries on LPC and 9 on STM|
 |lcd.encoderPinA|lcd.encoderPinA = 3.25|Sets the pin for connection A of the encoder|
 |lcd.encoderPinB|lcd.encoderPinB = 3.26|Sets the pin for connection B of the encoder|
 |lcd.encoderPinSw|lcd.encoderPinSw = 1.30|Sets the pin to be used for the encoder click|
